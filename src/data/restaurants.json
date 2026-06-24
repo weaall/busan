@@ -1,0 +1,2208 @@
+[
+  {
+    "id": "톤쇼우-부산대점",
+    "category": "일식",
+    "name": "톤쇼우 (부산대점)",
+    "address": "부산 금정구 금강로 247-10 (장전동), 1층",
+    "menus": [
+      "버크셔K 특 로스카츠",
+      "히레카츠"
+    ],
+    "lat": 35.2304111,
+    "lng": 129.0842615,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%86%A4%EC%87%BC%EC%9A%B0%20(%EB%B6%80%EC%82%B0%EB%8C%80%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EA%B8%88%EA%B0%95%EB%A1%9C%20247-10",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/tonshou",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "톤쇼우",
+    "matchScore": 31
+  },
+  {
+    "id": "포맨티코",
+    "category": "베트남",
+    "name": "포맨티코",
+    "address": "부산 금정구 장전로12번길 16 (장전동), 1층",
+    "menus": [
+      "사골쌀국수",
+      "파인애플볶음밥"
+    ],
+    "lat": 35.2284522,
+    "lng": 129.0877869,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%8F%AC%EB%A7%A8%ED%8B%B0%EC%BD%94%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EC%9E%A5%EC%A0%84%EB%A1%9C12%EB%B2%88%EA%B8%B8%2016",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/phomantico",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "부산대 포맨티코 본점",
+    "matchScore": 27
+  },
+  {
+    "id": "수림로족발",
+    "category": "한식",
+    "name": "수림로족발",
+    "address": "부산 금정구 수림로75번길 1 (장전동), 1층",
+    "menus": [
+      "족발",
+      "보쌈"
+    ],
+    "lat": 35.2343339,
+    "lng": 129.0850524,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%88%98%EB%A6%BC%EB%A1%9C%EC%A1%B1%EB%B0%9C%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EC%88%98%EB%A6%BC%EB%A1%9C75%EB%B2%88%EA%B8%B8%201",
+    "naverLink": "http://instagram.com/surim_ro_jokbal",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "수림로족발",
+    "matchScore": 27
+  },
+  {
+    "id": "칠성돌곱창",
+    "category": "한식",
+    "name": "칠성돌곱창",
+    "address": "부산 금정구 부산대학로49번길 49 (장전동), 1층",
+    "menus": [
+      "돌곱창 구이/전골"
+    ],
+    "lat": 35.2291122,
+    "lng": 129.0854487,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%B9%A0%EC%84%B1%EB%8F%8C%EA%B3%B1%EC%B0%BD%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EB%B6%80%EC%82%B0%EB%8C%80%ED%95%99%EB%A1%9C49%EB%B2%88%EA%B8%B8%2049",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "칠성돌곱창",
+    "matchScore": 31
+  },
+  {
+    "id": "에타리-부산대점",
+    "category": "카페",
+    "name": "에타리 (부산대점)",
+    "address": "부산 금정구 장전로18번길 23 (장전동), 1층",
+    "menus": [
+      "에그타르트"
+    ],
+    "lat": 35.2290011,
+    "lng": 129.0874301,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%97%90%ED%83%80%EB%A6%AC%20(%EB%B6%80%EC%82%B0%EB%8C%80%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EC%9E%A5%EC%A0%84%EB%A1%9C18%EB%B2%88%EA%B8%B8%2023",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "Etalee",
+    "matchScore": 19
+  },
+  {
+    "id": "교자비루",
+    "category": "이자카야",
+    "name": "교자비루",
+    "address": "부산 금정구 부산대학로50번길 39 (장전동), 1층",
+    "menus": [
+      "교자",
+      "맥주"
+    ],
+    "lat": 35.2333647,
+    "lng": 129.085715,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EA%B5%90%EC%9E%90%EB%B9%84%EB%A3%A8%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EB%B6%80%EC%82%B0%EB%8C%80%ED%95%99%EB%A1%9C50%EB%B2%88%EA%B8%B8%2039",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "교자비루",
+    "matchScore": 23
+  },
+  {
+    "id": "밀실-meelsil",
+    "category": "혼술바",
+    "name": "밀실 (Meelsil)",
+    "address": "부산 금정구 장전로20번길 24 (장전동), 1층",
+    "menus": [
+      "하이볼",
+      "칵테일",
+      "소시지 플래터"
+    ],
+    "lat": 35.232601,
+    "lng": 129.0876309,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B0%80%EC%8B%A4%20(Meelsil)%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EC%9E%A5%EC%A0%84%EB%A1%9C20%EB%B2%88%EA%B8%B8%2024",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/millsilbar",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "밀실",
+    "matchScore": 23
+  },
+  {
+    "id": "설봉돼지국밥",
+    "category": "국밥",
+    "name": "설봉돼지국밥",
+    "address": "부산 금정구 금강로 271-4 (장전동), 1층",
+    "menus": [
+      "돼지국밥",
+      "수육"
+    ],
+    "lat": 35.2398115,
+    "lng": 129.0868453,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%A4%EB%B4%89%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EA%B8%88%EA%B0%95%EB%A1%9C%20271-4",
+    "naverLink": "http://cityfood.co.kr/h9/seolbonggugbab",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "설봉돼지국밥",
+    "matchScore": 23
+  },
+  {
+    "id": "온천입구기장곰장어",
+    "category": "한식",
+    "name": "온천입구기장곰장어",
+    "address": "부산 동래구 시실로 20 (명륜동), 1~3층 건물 전체",
+    "menus": [
+      "곰장어 양념/소금구이"
+    ],
+    "lat": 35.216964,
+    "lng": 129.0859208,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%A8%EC%B2%9C%EC%9E%85%EA%B5%AC%EA%B8%B0%EC%9E%A5%EA%B3%B0%EC%9E%A5%EC%96%B4%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%8B%9C%EC%8B%A4%EB%A1%9C%2020",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "온천입구기장곰장어",
+    "matchScore": 31
+  },
+  {
+    "id": "미미루-온천장본점",
+    "category": "중식",
+    "name": "미미루 (온천장본점)",
+    "address": "부산 동래구 온천장로 91-1 (온천동), 1층",
+    "menus": [
+      "탕수육",
+      "유린기",
+      "멘보샤"
+    ],
+    "lat": 35.2194939,
+    "lng": 129.0829612,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%AF%B8%EB%AF%B8%EB%A3%A8%20(%EC%98%A8%EC%B2%9C%EC%9E%A5%EB%B3%B8%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%98%A8%EC%B2%9C%EC%9E%A5%EB%A1%9C%2091-1",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "미미루",
+    "matchScore": 31
+  },
+  {
+    "id": "모모스커피-본점",
+    "category": "카페",
+    "name": "모모스커피 (본점)",
+    "address": "부산 금정구 오시게로 20 (부곡동), 1~2층 건물 전체",
+    "menus": [
+      "스페셜티 커피",
+      "디저트"
+    ],
+    "lat": 35.2192677,
+    "lng": 129.0864433,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%AA%A8%EB%AA%A8%EC%8A%A4%EC%BB%A4%ED%94%BC%20(%EB%B3%B8%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EC%98%A4%EC%8B%9C%EA%B2%8C%EB%A1%9C%2020",
+    "naverLink": "https://www.momos.co.kr/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "모모스커피 본점",
+    "matchScore": 27
+  },
+  {
+    "id": "전산가든",
+    "category": "한식",
+    "name": "전산가든",
+    "address": "부산 기장군 일광읍 학리길 16, 1층",
+    "menus": [
+      "아귀찜",
+      "아귀수육"
+    ],
+    "lat": 35.2577772,
+    "lng": 129.2429058,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%A0%84%EC%82%B0%EA%B0%80%EB%93%A0%20%EB%B6%80%EC%82%B0%20%EA%B8%B0%EC%9E%A5%EA%B5%B0%20%EC%9D%BC%EA%B4%91%EC%9D%8D%20%ED%95%99%EB%A6%AC%EA%B8%B8%2016",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "전산가든",
+    "matchScore": 22
+  },
+  {
+    "id": "올바릇식당-기장본점",
+    "category": "한식",
+    "name": "올바릇식당 (기장본점)",
+    "address": "부산 기장군 일광읍 문오성길 61, 1~2층",
+    "menus": [
+      "꼬막비빔밥",
+      "꼬막육전대판"
+    ],
+    "lat": 35.2827981,
+    "lng": 129.2592535,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%AC%EB%B0%94%EB%A6%87%EC%8B%9D%EB%8B%B9%20(%EA%B8%B0%EC%9E%A5%EB%B3%B8%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EA%B8%B0%EC%9E%A5%EA%B5%B0%20%EC%9D%BC%EA%B4%91%EC%9D%8D%20%EB%AC%B8%EC%98%A4%EC%84%B1%EA%B8%B8%2061",
+    "naverLink": "https://www.instagram.com/all_barut_kitchen/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "올바릇식당 기장본점",
+    "matchScore": 18
+  },
+  {
+    "id": "삼진포차-광안리점",
+    "category": "포차/술집",
+    "name": "삼진포차 (광안리점)",
+    "address": "부산 수영구 광안해변로 251 (민락동), 3층",
+    "menus": [
+      "삼겹한판",
+      "조개탕",
+      "해물파전"
+    ],
+    "lat": 35.1552441,
+    "lng": 129.1213274,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%82%BC%EC%A7%84%ED%8F%AC%EC%B0%A8%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20251",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "삼진포차",
+    "matchScore": 31
+  },
+  {
+    "id": "플라잉-드래곤",
+    "category": "중식 펍",
+    "name": "플라잉 드래곤",
+    "address": "부산 수영구 광안로61번나길 8 (민락동), 2층",
+    "menus": [
+      "유린기",
+      "크림새우",
+      "마라전골"
+    ],
+    "lat": 35.1554006,
+    "lng": 129.1201891,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%94%8C%EB%9D%BC%EC%9E%89%20%EB%93%9C%EB%9E%98%EA%B3%A4%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%EB%A1%9C61%EB%B2%88%EB%82%98%EA%B8%B8%208",
+    "naverLink": "https://www.instagram.com/flyingdragon_official",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "플라잉드래곤 부산",
+    "matchScore": 27
+  },
+  {
+    "id": "등대할매집",
+    "category": "노포/석쇠구이",
+    "name": "등대할매집",
+    "address": "부산 서구 등대로 107 (남부민동 523-28)",
+    "menus": [
+      "연탄불 바다장어구이",
+      "장어탕"
+    ],
+    "lat": 35.0853858,
+    "lng": 129.0264682,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%93%B1%EB%8C%80%ED%95%A0%EB%A7%A4%EC%A7%91%20%EB%B6%80%EC%82%B0%20%EC%84%9C%EA%B5%AC%20%EB%93%B1%EB%8C%80%EB%A1%9C%20107",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "등대할매집",
+    "matchScore": 31
+  },
+  {
+    "id": "부산항먹태클럽",
+    "category": "포차/맥주",
+    "name": "부산항먹태클럽",
+    "address": "부산 수영구 광안해변로277번길 11 (민락동), 1층",
+    "menus": [
+      "바삭먹태",
+      "통골뱅이탕",
+      "치킨류"
+    ],
+    "lat": 35.1570171,
+    "lng": 129.1241968,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B6%80%EC%82%B0%ED%95%AD%EB%A8%B9%ED%83%9C%ED%81%B4%EB%9F%BD%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C277%EB%B2%88%EA%B8%B8%2011",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "부산항 먹태클럽",
+    "matchScore": 31
+  },
+  {
+    "id": "이조숯불갈비",
+    "category": "고깃집/노포",
+    "name": "이조숯불갈비",
+    "address": "부산 수영구 망미배산로10번길 40 (망미동), 1층",
+    "menus": [
+      "돼지생갈비",
+      "양념갈비"
+    ],
+    "lat": 35.1756985,
+    "lng": 129.1069507,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9D%B4%EC%A1%B0%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EB%A7%9D%EB%AF%B8%EB%B0%B0%EC%82%B0%EB%A1%9C10%EB%B2%88%EA%B8%B8%2040",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "이조숯불갈비",
+    "matchScore": 31
+  },
+  {
+    "id": "k맥-1933-전포점",
+    "category": "포차/술집",
+    "name": "K맥 1933 (전포점)",
+    "address": "부산 부산진구 동성로49번길 20 (전포동 334-49)",
+    "menus": [
+      "한우대창전골",
+      "유린기",
+      "먹태 등 안주류"
+    ],
+    "lat": 35.155084,
+    "lng": 129.0673075,
+    "naverMapUrl": "https://map.naver.com/v5/search/K%EB%A7%A5%201933%20(%EC%A0%84%ED%8F%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%84%B1%EB%A1%9C49%EB%B2%88%EA%B8%B8%2020",
+    "naverLink": "https://www.instagram.com/kmac1933_official",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "K맥1933 전포점",
+    "matchScore": 27
+  },
+  {
+    "id": "k맥-1933-수영점-본점",
+    "category": "포차/술집",
+    "name": "K맥 1933 (수영점/본점)",
+    "address": "부산 수영구 수영로702번길 21 (광안동), 1층",
+    "menus": [
+      "한우대창전골",
+      "유린기",
+      "먹태 등 안주류"
+    ],
+    "lat": 35.1669128,
+    "lng": 129.1167709,
+    "naverMapUrl": "https://map.naver.com/v5/search/K%EB%A7%A5%201933%20(%EC%88%98%EC%98%81%EC%A0%90%2F%EB%B3%B8%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EC%88%98%EC%98%81%EB%A1%9C702%EB%B2%88%EA%B8%B8%2021",
+    "naverLink": "https://www.youtube.com/channel/UCZsG-UFu0_ulDsgaiB5jS5Q",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "K맥1933 수영본점",
+    "matchScore": 27
+  },
+  {
+    "id": "영도-포차거리",
+    "category": "포차거리",
+    "name": "영도 포차거리",
+    "address": "부산 영도구 대교동1가 80-1 (영도대교 밑 바닷가 일대)",
+    "menus": [
+      "LA갈비",
+      "꼼장어",
+      "닭발 등"
+    ],
+    "lat": 35.0926795,
+    "lng": 129.0392866,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%81%EB%8F%84%20%ED%8F%AC%EC%B0%A8%EA%B1%B0%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EC%98%81%EB%8F%84%EA%B5%AC%20%EB%8C%80%EA%B5%90%EB%8F%991%EA%B0%80%2080-1",
+    "naverLink": "https://www.instagram.com/imisug652",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "대교횟집",
+    "matchScore": 11
+  },
+  {
+    "id": "부산역-포차거리",
+    "category": "포차거리",
+    "name": "부산역 포차거리",
+    "address": "부산 동구 중앙대로196번길 13 (초량동, 부산역 광장 옆)",
+    "menus": [
+      "고갈비",
+      "해산물 모듬",
+      "우동 등"
+    ],
+    "lat": 35.1201383,
+    "lng": 129.0386581,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B6%80%EC%82%B0%EC%97%AD%20%ED%8F%AC%EC%B0%A8%EA%B1%B0%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C196%EB%B2%88%EA%B8%B8%2013",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "6거리포차",
+    "matchScore": 11
+  },
+  {
+    "id": "서면-포차거리",
+    "category": "포차거리",
+    "name": "서면 포차거리",
+    "address": "부산 부산진구 가야대로784번길 37 (부전동), 롯데백화점 후문 일대",
+    "menus": [
+      "똥집구이",
+      "계란말이",
+      "고갈비 등"
+    ],
+    "lat": null,
+    "lng": null,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%ED%8F%AC%EC%B0%A8%EA%B1%B0%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EA%B0%80%EC%95%BC%EB%8C%80%EB%A1%9C784%EB%B2%88%EA%B8%B8%2037%2C%20%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%ED%9B%84%EB%AC%B8",
+    "naverLink": null,
+    "geocodeStatus": "area"
+  },
+  {
+    "id": "남포동-포차거리",
+    "category": "포차거리",
+    "name": "남포동 포차거리",
+    "address": "부산 중구 구덕로 16-1 (창선동1가, PIFF광장/남포역 일대)",
+    "menus": [
+      "고래고기",
+      "꼼장어",
+      "야채토스트 등"
+    ],
+    "lat": 35.0984323,
+    "lng": 129.0267665,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%82%A8%ED%8F%AC%EB%8F%99%20%ED%8F%AC%EC%B0%A8%EA%B1%B0%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EA%B5%AC%EB%8D%95%EB%A1%9C%2016-1",
+    "naverLink": "https://cu.bgfretail.com/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "CU 남포포차거리점",
+    "matchScore": 6
+  },
+  {
+    "id": "범일동-포차거리",
+    "category": "포차거리",
+    "name": "범일동 포차거리",
+    "address": "부산 동구 조방로 31 (범일동, 조방앞 현대백화점 인근 주차장 쪽)",
+    "menus": [
+      "돼지갈비",
+      "오돌뼈",
+      "탕류 등"
+    ],
+    "lat": 35.1201383,
+    "lng": 129.0386581,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B2%94%EC%9D%BC%EB%8F%99%20%ED%8F%AC%EC%B0%A8%EA%B1%B0%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%A1%B0%EB%B0%A9%EB%A1%9C%2031",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "6거리포차",
+    "matchScore": 6
+  },
+  {
+    "id": "소제이-부산서면점",
+    "category": "소고기/갈비구이",
+    "name": "소제이 (부산서면점)",
+    "address": "부산 부산진구 중앙대로691번가길 25-4 (부전동), 1층",
+    "menus": [
+      "LA생갈비",
+      "부추소꼬리찜",
+      "매운소꼬리찜"
+    ],
+    "lat": 35.1554544,
+    "lng": 129.0553246,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%86%8C%EC%A0%9C%EC%9D%B4%20(%EB%B6%80%EC%82%B0%EC%84%9C%EB%A9%B4%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C691%EB%B2%88%EA%B0%80%EA%B8%B8%2025-4",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/so_j1986_",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "소제이 부산서면점",
+    "matchScore": 27
+  },
+  {
+    "id": "서면-가로수그늘아래",
+    "category": "요리주점",
+    "name": "서면 가로수그늘아래",
+    "address": "부산 부산진구 동천로85번길 18 (부전동), 1층",
+    "menus": [
+      "보쌈",
+      "모듬전",
+      "한식 안주"
+    ],
+    "lat": 35.1563311,
+    "lng": 129.0618854,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EA%B0%80%EB%A1%9C%EC%88%98%EA%B7%B8%EB%8A%98%EC%95%84%EB%9E%98%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C85%EB%B2%88%EA%B8%B8%2018",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "가로수 그늘 아래",
+    "matchScore": 23
+  },
+  {
+    "id": "전포-사냥꾼",
+    "category": "포차/술집",
+    "name": "전포 사냥꾼",
+    "address": "부산 부산진구 전포대로210번길 24 (전포동), 1층",
+    "menus": [
+      "석쇠불고기",
+      "모듬해물",
+      "계란말이"
+    ],
+    "lat": 35.1551276,
+    "lng": 129.0672738,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%A0%84%ED%8F%AC%20%EC%82%AC%EB%83%A5%EA%BE%BC%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A0%84%ED%8F%AC%EB%8C%80%EB%A1%9C210%EB%B2%88%EA%B8%B8%2024",
+    "naverLink": "https://www.instagram.com/hunter_997_",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "전포 사냥꾼",
+    "matchScore": 23
+  },
+  {
+    "id": "서면-상제씨",
+    "category": "요리주점/핫플",
+    "name": "서면 상제씨",
+    "address": "부산 부산진구 동천로85번길 31-18 (부전동), 1층",
+    "menus": [
+      "스지아롱사태전골",
+      "육회",
+      "불불이족발"
+    ],
+    "lat": 35.1561453,
+    "lng": 129.0606215,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EC%83%81%EC%A0%9C%EC%94%A8%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C85%EB%B2%88%EA%B8%B8%2031-18",
+    "naverLink": "http://instagram.com/_ssanje_cc",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "상제씨",
+    "matchScore": 27
+  },
+  {
+    "id": "전포-저수지",
+    "category": "야장/노상포차",
+    "name": "전포 저수지",
+    "address": "부산 부산진구 동천로132번길 12-5 (전포동), 야외/1층",
+    "menus": [
+      "제철 해산물",
+      "조개탕",
+      "땡초정종"
+    ],
+    "lat": 35.1605,
+    "lng": 129.0630794,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%A0%84%ED%8F%AC%20%EC%A0%80%EC%88%98%EC%A7%80%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C132%EB%B2%88%EA%B8%B8%2012-5%2C%20%EC%95%BC%EC%99%B8%2F1%EC%B8%B5",
+    "naverLink": "https://catchtable.co.kr/jeosuji",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "저수지",
+    "matchScore": 27
+  },
+  {
+    "id": "서면-마로니에",
+    "category": "야장/노상포차",
+    "name": "서면 마로니에",
+    "address": "부산 부산진구 동천로 49 (부전동) 밀양마로니에포차 야외",
+    "menus": [
+      "고갈비",
+      "똥집구이",
+      "스팸계란"
+    ],
+    "lat": 35.1531898,
+    "lng": 129.0619274,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EB%A7%88%EB%A1%9C%EB%8B%88%EC%97%90%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C%2049%20%EB%B0%80%EC%96%91%EB%A7%88%EB%A1%9C%EB%8B%88%EC%97%90%ED%8F%AC%EC%B0%A8%20%EC%95%BC%EC%99%B8",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "밀양마로니에포차",
+    "matchScore": 19
+  },
+  {
+    "id": "서면-아는오빠포차",
+    "category": "포차/술집",
+    "name": "서면 아는오빠포차",
+    "address": "부산 부산진구 서전로10번길 31-14 (부전동), 1층",
+    "menus": [
+      "통오징어 짬뽕탕",
+      "국물닭발",
+      "골뱅이소면"
+    ],
+    "lat": 35.1562605,
+    "lng": 129.0618548,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EC%95%84%EB%8A%94%EC%98%A4%EB%B9%A0%ED%8F%AC%EC%B0%A8%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C10%EB%B2%88%EA%B8%B8%2031-14",
+    "naverLink": "https://instagram.com/yong_g_?igshid=YmMyMTA2M2Y=",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "아는오빠포차 서면본점",
+    "matchScore": 11
+  },
+  {
+    "id": "전포-압로",
+    "category": "오리/석쇠구이",
+    "name": "전포 압로",
+    "address": "부산 부산진구 동천로132번길 22-5 (전포동), 1층",
+    "menus": [
+      "오리 회전구이",
+      "생오리 숯불구이"
+    ],
+    "lat": 35.1603345,
+    "lng": 129.0634514,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%A0%84%ED%8F%AC%20%EC%95%95%EB%A1%9C%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C132%EB%B2%88%EA%B8%B8%2022-5",
+    "naverLink": "https://www.instagram.com/spinduck_jeonpo?igsh=MWcweWl1ODNxeXZrNg==",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "압로",
+    "matchScore": 27
+  },
+  {
+    "id": "서면-김씨반주",
+    "category": "포차/야장",
+    "name": "서면 김씨반주",
+    "address": "부산 부산진구 중앙대로680번가길 80-17 (부전동), 1층",
+    "menus": [
+      "샤브샤브",
+      "닭목살구이",
+      "쌍욕계란말이"
+    ],
+    "lat": 35.1569616,
+    "lng": 129.0617475,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EA%B9%80%EC%94%A8%EB%B0%98%EC%A3%BC%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C680%EB%B2%88%EA%B0%80%EA%B8%B8%2080-17",
+    "naverLink": "https://www.instagram.com/hoonhyuk_kitchen/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "김씨반주",
+    "matchScore": 27
+  },
+  {
+    "id": "전포-단디",
+    "category": "이자카야",
+    "name": "전포 단디",
+    "address": "부산 부산진구 동천로 56 (전포동), 1층",
+    "menus": [
+      "연어사시미",
+      "나베류",
+      "명란구이"
+    ],
+    "lat": 35.1574179,
+    "lng": 129.0640876,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%A0%84%ED%8F%AC%20%EB%8B%A8%EB%94%94%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C%2056",
+    "naverLink": "http://app.catchtable.co.kr/ct/shop/dandi",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "단디",
+    "matchScore": 19
+  },
+  {
+    "id": "서면-가부키초",
+    "category": "요리주점",
+    "name": "서면 가부키초",
+    "address": "부산 부산진구 동천로95번길 11 (부전동), 1층",
+    "menus": [
+      "야키토리",
+      "스키야키",
+      "하이볼"
+    ],
+    "lat": 35.1562615,
+    "lng": 129.0604373,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EA%B0%80%EB%B6%80%ED%82%A4%EC%B4%88%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C95%EB%B2%88%EA%B8%B8%2011",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "가부키초",
+    "matchScore": 23
+  },
+  {
+    "id": "서면-간판없는집",
+    "category": "한식/노포",
+    "name": "서면 간판없는집",
+    "address": "부산 서전로 16-1 골목 안 (부전동), 1층",
+    "menus": [
+      "김치찌개",
+      "돼지볶음",
+      "계란말이"
+    ],
+    "lat": 35.1574988,
+    "lng": 129.0616621,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EA%B0%84%ED%8C%90%EC%97%86%EB%8A%94%EC%A7%91%20%EB%B6%80%EC%82%B0%20%EC%84%9C%EC%A0%84%EB%A1%9C%2016-1%20%EA%B3%A8%EB%AA%A9%20%EC%95%88",
+    "naverLink": "https://www.instagram.com/ganpanuepda_official/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "간판없는집",
+    "matchScore": 17
+  },
+  {
+    "id": "전포-한날한시",
+    "category": "요리주점",
+    "name": "전포 한날한시",
+    "address": "부산 부산진구 전포대로216번길 20 (전포동), 1층",
+    "menus": [
+      "소고기 튀김",
+      "크림짬뽕탕",
+      "칠리새우"
+    ],
+    "lat": 35.1557158,
+    "lng": 129.0666745,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%A0%84%ED%8F%AC%20%ED%95%9C%EB%82%A0%ED%95%9C%EC%8B%9C%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A0%84%ED%8F%AC%EB%8C%80%EB%A1%9C216%EB%B2%88%EA%B8%B8%2020",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "한날한시",
+    "matchScore": 27
+  },
+  {
+    "id": "서면-마당",
+    "category": "고깃집/노포",
+    "name": "서면 마당",
+    "address": "부산 부산진구 가야대로784번길 46-10 (부전동), 1층",
+    "menus": [
+      "솥뚜껑 삼겹살",
+      "돼지갈비"
+    ],
+    "lat": 35.1542787,
+    "lng": 129.0573896,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EB%A7%88%EB%8B%B9%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EA%B0%80%EC%95%BC%EB%8C%80%EB%A1%9C784%EB%B2%88%EA%B8%B8%2046-10",
+    "naverLink": "https://www.sangsangmadang.com/stay/BS",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "KT&amp;G상상마당 부산스테이",
+    "matchScore": 11
+  },
+  {
+    "id": "수영-마츠-matsu",
+    "category": "이자카야",
+    "name": "수영 마츠 (Matsu)",
+    "address": "부산 수영구 연수로416번길 37-1 (광안동), 1층",
+    "menus": [
+      "야키토리(닭꼬치) 5종/7종",
+      "나가사키 짬뽕"
+    ],
+    "lat": 35.1472284,
+    "lng": 129.1123727,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%88%98%EC%98%81%20%EB%A7%88%EC%B8%A0%20(Matsu)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EC%97%B0%EC%88%98%EB%A1%9C416%EB%B2%88%EA%B8%B8%2037-1",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/sushi_matsu",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "스시마츠",
+    "matchScore": 6
+  },
+  {
+    "id": "연화리-해녀촌",
+    "category": "해산물/포차",
+    "name": "연화리 해녀촌",
+    "address": "부산 기장군 기장읍 연화리 277-1 일대",
+    "menus": [
+      "모듬 해산물",
+      "전복죽",
+      "산낙지",
+      "해삼"
+    ],
+    "lat": 35.2176835,
+    "lng": 129.2264819,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%97%B0%ED%99%94%EB%A6%AC%20%ED%95%B4%EB%85%80%EC%B4%8C%20%EB%B6%80%EC%82%B0%20%EA%B8%B0%EC%9E%A5%EA%B5%B0%20%EA%B8%B0%EC%9E%A5%EC%9D%8D%20%EC%97%B0%ED%99%94%EB%A6%AC%20277-1",
+    "naverLink": "https://blog.naver.com/themejung",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "싱싱채운 기장연화리",
+    "matchScore": 6
+  },
+  {
+    "id": "옛날집베이컨꼬지",
+    "category": "포차/꼬치구이",
+    "name": "옛날집베이컨꼬지",
+    "address": "부산 해운대구 구남로 39 (중동), 2층",
+    "menus": [
+      "베트남식/석쇠 베이컨말이꼬치",
+      "안주류"
+    ],
+    "lat": 35.1608313,
+    "lng": 129.1614712,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%9B%EB%82%A0%EC%A7%91%EB%B2%A0%EC%9D%B4%EC%BB%A8%EA%BC%AC%EC%A7%80%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%20%EA%B5%AC%EB%82%A8%EB%A1%9C%2039",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "옛날집베이컨꼬지",
+    "matchScore": 31
+  },
+  {
+    "id": "사철야장-광안리점",
+    "category": "야장/요리주점",
+    "name": "사철야장 (광안리점)",
+    "address": "부산 수영구 광안해변로295번길 4-5 (민락동), 1층",
+    "menus": [
+      "사철조개탕",
+      "도다리세꼬시",
+      "야장 안주"
+    ],
+    "lat": 35.1521233,
+    "lng": 129.1170044,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%82%AC%EC%B2%A0%EC%95%BC%EC%9E%A5%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C295%EB%B2%88%EA%B8%B8%204-5",
+    "naverLink": "https://www.instagram.com/gwangan_beachpark/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "광안비치파크X사철야장",
+    "matchScore": 18
+  },
+  {
+    "id": "부평양곱창-거리",
+    "category": "곱창거리",
+    "name": "부평양곱창 거리",
+    "address": "부산 중구 부평2길 17 (부평동2가) 일대",
+    "menus": [
+      "돌판양곱창",
+      "곱창전골",
+      "소금구이"
+    ],
+    "lat": null,
+    "lng": null,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B6%80%ED%8F%89%EC%96%91%EA%B3%B1%EC%B0%BD%20%EA%B1%B0%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EB%B6%80%ED%8F%892%EA%B8%B8%2017",
+    "naverLink": null,
+    "geocodeStatus": "area"
+  },
+  {
+    "id": "금포나루-돌게탕",
+    "category": "노포/돌게탕",
+    "name": "금포나루 돌게탕",
+    "address": "부산 중구 중앙대로41번길 8 (중앙동1가), 1층",
+    "menus": [
+      "돌게탕",
+      "LA갈비",
+      "대구뽈찜"
+    ],
+    "lat": 35.0989926,
+    "lng": 129.0345115,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EA%B8%88%ED%8F%AC%EB%82%98%EB%A3%A8%20%EB%8F%8C%EA%B2%8C%ED%83%95%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C41%EB%B2%88%EA%B8%B8%208",
+    "naverLink": "https://www.instagram.com/geumponaru",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "금포나루원조돌게탕",
+    "matchScore": 6
+  },
+  {
+    "id": "멕시칸치킨-범5점",
+    "category": "치킨/노포",
+    "name": "멕시칸치킨 범5점",
+    "address": "부산 동구 범곡로 13 (범일동), 1층",
+    "menus": [
+      "후라이드치킨",
+      "양념치킨"
+    ],
+    "lat": 35.132917,
+    "lng": 129.0555319,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%A9%95%EC%8B%9C%EC%B9%B8%EC%B9%98%ED%82%A8%20%EB%B2%945%EC%A0%90%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EB%B2%94%EA%B3%A1%EB%A1%9C%2013",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "멕시칸치킨 범5점",
+    "matchScore": 18
+  },
+  {
+    "id": "광안리-초장집",
+    "category": "횟집/초장집",
+    "name": "광안리 초장집",
+    "address": "부산 수영구 광안해변로344번길 17-20 (민락동), 수변마을 일대",
+    "menus": [
+      "활어회",
+      "매운탕",
+      "상차림(초장값)"
+    ],
+    "lat": 35.1543757,
+    "lng": 129.128476,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EA%B4%91%EC%95%88%EB%A6%AC%20%EC%B4%88%EC%9E%A5%EC%A7%91%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C344%EB%B2%88%EA%B8%B8%2017-20%2C%20%EC%88%98%EB%B3%80%EB%A7%88%EC%9D%84",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "미소회초장",
+    "matchScore": 15
+  },
+  {
+    "id": "서면-다이린",
+    "category": "이자카야",
+    "name": "서면 다이린",
+    "address": "부산 부산진구 서전로10번길 31-7 (부전동), 1층",
+    "menus": [
+      "연어사시미",
+      "모듬사시미",
+      "하이볼"
+    ],
+    "lat": 35.1557926,
+    "lng": 129.0604913,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9C%EB%A9%B4%20%EB%8B%A4%EC%9D%B4%EB%A6%B0%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C10%EB%B2%88%EA%B8%B8%2031-7",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "다이린",
+    "matchScore": 19
+  },
+  {
+    "id": "동백횟집",
+    "category": "횟집",
+    "name": "동백횟집",
+    "address": "부산 해운대구 해운대해변로 203 (우동), 오션타워 1층",
+    "menus": [
+      "자연산 활어회",
+      "코스요리"
+    ],
+    "lat": 35.1604281,
+    "lng": 129.1546366,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%8F%99%EB%B0%B1%ED%9A%9F%EC%A7%91%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%20%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EB%B3%80%EB%A1%9C%20203%2C%20%EC%98%A4%EC%85%98%ED%83%80%EC%9B%8C%201%EC%B8%B5",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "동백섬횟집",
+    "matchScore": 15
+  },
+  {
+    "id": "삼산면옥",
+    "category": "밀면",
+    "name": "삼산면옥",
+    "address": "부산 영도구 태종로 305 (청학동), 1층",
+    "menus": [
+      "밀면",
+      "비빔밀면",
+      "만두"
+    ],
+    "lat": 35.1183834,
+    "lng": 129.0381861,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%82%BC%EC%82%B0%EB%A9%B4%EC%98%A5%20%EB%B6%80%EC%82%B0%20%EC%98%81%EB%8F%84%EA%B5%AC%20%ED%83%9C%EC%A2%85%EB%A1%9C%20305",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "삼산면옥",
+    "matchScore": 12
+  },
+  {
+    "id": "이재모피자-본점",
+    "category": "피자/양식",
+    "name": "이재모피자 (본점)",
+    "address": "부산 중구 광복중앙로 31 (신창동1가), 1층",
+    "menus": [
+      "이재모 크러스트 피자",
+      "치즈 크러스트"
+    ],
+    "lat": 35.1021296,
+    "lng": 129.030776,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9D%B4%EC%9E%AC%EB%AA%A8%ED%94%BC%EC%9E%90%20(%EB%B3%B8%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EA%B4%91%EB%B3%B5%EC%A4%91%EC%95%99%EB%A1%9C%2031",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "이재모피자 본점",
+    "matchScore": 27
+  },
+  {
+    "id": "매드독스-광안리점",
+    "category": "피자/시카고",
+    "name": "매드독스 (광안리점)",
+    "address": "부산 수영구 광안해변로 189 (광안동), 2층",
+    "menus": [
+      "오리지널 시카고피자",
+      "볼네이즈 파스타"
+    ],
+    "lat": 35.1545791,
+    "lng": 129.1197616,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%A7%A4%EB%93%9C%EB%8F%85%EC%8A%A4%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20189",
+    "naverLink": "http://www.instagram.com/maddogspizzapasta_official",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "매드독스 광안리점",
+    "matchScore": 18
+  },
+  {
+    "id": "자매국밥",
+    "category": "국밥",
+    "name": "자매국밥",
+    "address": "부산 수영구 민락본동로27번길 56 (민락동), 1층",
+    "menus": [
+      "돼지국밥",
+      "순대국밥",
+      "수육"
+    ],
+    "lat": 35.1582754,
+    "lng": 129.1257154,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9E%90%EB%A7%A4%EA%B5%AD%EB%B0%A5%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EB%AF%BC%EB%9D%BD%EB%B3%B8%EB%8F%99%EB%A1%9C27%EB%B2%88%EA%B8%B8%2056",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "자매국밥",
+    "matchScore": 31
+  },
+  {
+    "id": "온밥",
+    "category": "한식/생선구이",
+    "name": "온밥",
+    "address": "부산 수영구 수영로510번길 43 (광안동), 1층",
+    "menus": [
+      "금태구이 한상",
+      "고등어구이 한상",
+      "메로구이"
+    ],
+    "lat": 35.1534927,
+    "lng": 129.1148445,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%A8%EB%B0%A5%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EC%88%98%EC%98%81%EB%A1%9C510%EB%B2%88%EA%B8%B8%2043",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/onbab?from=share&type=WAITING",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "온밥 광안점",
+    "matchScore": 23
+  },
+  {
+    "id": "안목",
+    "category": "국밥",
+    "name": "안목",
+    "address": "부산 수영구 광남로22번길 3 (광안동), 1층",
+    "menus": [
+      "돼지국밥",
+      "머리꼬기 고기"
+    ],
+    "lat": 35.1449906,
+    "lng": 129.1106882,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%95%88%EB%AA%A9%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EB%82%A8%EB%A1%9C22%EB%B2%88%EA%B8%B8%203",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/anmok_busan?from=share&type=WAITING",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "안목",
+    "matchScore": 26
+  },
+  {
+    "id": "피리피리",
+    "category": "태국음식/주점",
+    "name": "피리피리",
+    "address": "부산 부산진구 서전로58번길 37 (전포동), 1층",
+    "menus": [
+      "태국식 닭튀김",
+      "똠얌꿍",
+      "팟타이"
+    ],
+    "lat": 35.1637738,
+    "lng": 129.118023,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%94%BC%EB%A6%AC%ED%94%BC%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C58%EB%B2%88%EA%B8%B8%2037",
+    "naverLink": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/pili-pili",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "피리피리",
+    "matchScore": 12
+  },
+  {
+    "id": "융캉찌에-광안리점",
+    "category": "대만음식",
+    "name": "융캉찌에 (광안리점)",
+    "address": "부산 수영구 광안해변로277번길 10 (민락동), 1층",
+    "menus": [
+      "우육면",
+      "탄탄면",
+      "가지튀김"
+    ],
+    "lat": 35.1563741,
+    "lng": 129.1242104,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9C%B5%EC%BA%89%EC%B0%8C%EC%97%90%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C277%EB%B2%88%EA%B8%B8%2010",
+    "naverLink": "https://catchtable.co.kr/yongkang_zzie",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "융캉찌에 광안본점",
+    "matchScore": 27
+  },
+  {
+    "id": "나가하마만게츠",
+    "category": "일식 라멘",
+    "name": "나가하마만게츠",
+    "address": "부산 해운대구 우동1로 57 (우동), 1층",
+    "menus": [
+      "나가하마라멘",
+      "야끼라멘"
+    ],
+    "lat": 35.1665856,
+    "lng": 129.1575255,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%82%98%EA%B0%80%ED%95%98%EB%A7%88%EB%A7%8C%EA%B2%8C%EC%B8%A0%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%20%EC%9A%B0%EB%8F%991%EB%A1%9C%2057",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/mangetsu",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "나가하마만게츠",
+    "matchScore": 31
+  },
+  {
+    "id": "비비재",
+    "category": "한식/전통주",
+    "name": "비비재",
+    "address": "부산 부산진구 동천로85번길 31 (부전동), 1층",
+    "menus": [
+      "한식 수육",
+      "감자전",
+      "전통주"
+    ],
+    "lat": 35.1479396,
+    "lng": 129.1114535,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B9%84%EB%B9%84%EC%9E%AC%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C85%EB%B2%88%EA%B8%B8%2031",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "비비재",
+    "matchScore": 16
+  },
+  {
+    "id": "백일평냉",
+    "category": "평양냉면",
+    "name": "백일평냉",
+    "address": "부산 해운대구 해운대해변로 353 (중동), 1층",
+    "menus": [
+      "평양냉면",
+      "어복쟁반",
+      "접시만두"
+    ],
+    "lat": 35.1485574,
+    "lng": 129.1116385,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B0%B1%EC%9D%BC%ED%8F%89%EB%83%89%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%20%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EB%B3%80%EB%A1%9C%20353",
+    "naverLink": "https://www.instagram.com/foodmasta/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "백일평냉",
+    "matchScore": 12
+  },
+  {
+    "id": "바오하우스",
+    "category": "대만음식",
+    "name": "바오하우스",
+    "address": "부산 부산진구 서전로38번길 62-9 (전포동), 2층",
+    "menus": [
+      "클래식바오",
+      "가지튀김",
+      "마파두부"
+    ],
+    "lat": 35.1548955,
+    "lng": 129.0633392,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B0%94%EC%98%A4%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C38%EB%B2%88%EA%B8%B8%2062-9",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/baohaus?from=share&type=WAITING",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "바오하우스",
+    "matchScore": 31
+  },
+  {
+    "id": "송헌집",
+    "category": "한식/숙성회",
+    "name": "송헌집",
+    "address": "부산 부산진구 서전로58번길 32 (전포동), 1층",
+    "menus": [
+      "숙성 사시미 모듬",
+      "육회",
+      "스지전골"
+    ],
+    "lat": 35.1565547,
+    "lng": 129.1214394,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%86%A1%ED%97%8C%EC%A7%91%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C58%EB%B2%88%EA%B8%B8%2032",
+    "naverLink": "https://www.instagram.com/songheon___",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "송헌집",
+    "matchScore": 12
+  },
+  {
+    "id": "아웃트로-바이-비토",
+    "category": "이탈리안",
+    "name": "아웃트로 바이 비토",
+    "address": "부산 해운대구 달맞이길117번가길 120-33 (중동), 1층",
+    "menus": [
+      "생면 파스타",
+      "라자냐",
+      "와인 안주"
+    ],
+    "lat": 35.1583531,
+    "lng": 129.1278544,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%95%84%EC%9B%83%ED%8A%B8%EB%A1%9C%20%EB%B0%94%EC%9D%B4%20%EB%B9%84%ED%86%A0%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%20%EB%8B%AC%EB%A7%9E%EC%9D%B4%EA%B8%B8117%EB%B2%88%EA%B0%80%EA%B8%B8%20120-33",
+    "naverLink": "https://www.instagram.com/vito.kim",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "아웃트로바이비토",
+    "matchScore": 12
+  },
+  {
+    "id": "해운대-암소갈비집",
+    "category": "소고기/갈비구이",
+    "name": "해운대 암소갈비집",
+    "address": "부산 해운대구 중동2로10번길 32 (중동), 1층 전체",
+    "menus": [
+      "생갈비",
+      "양념갈비",
+      "감자사리"
+    ],
+    "lat": 35.1632948,
+    "lng": 129.1666229,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%95%B4%EC%9A%B4%EB%8C%80%20%EC%95%94%EC%86%8C%EA%B0%88%EB%B9%84%EC%A7%91%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%20%EC%A4%91%EB%8F%992%EB%A1%9C10%EB%B2%88%EA%B8%B8%2032",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "해운대암소갈비집주차장",
+    "matchScore": 27
+  },
+  {
+    "id": "남천가야밀면",
+    "category": "밀면",
+    "name": "남천가야밀면",
+    "address": "부산 수영구 황령대로489번길 10 (남천동), 1층",
+    "menus": [
+      "밀면",
+      "비빔밀면",
+      "만두"
+    ],
+    "lat": 35.1456621,
+    "lng": 129.1118861,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%82%A8%EC%B2%9C%EA%B0%80%EC%95%BC%EB%B0%80%EB%A9%B4%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%ED%99%A9%EB%A0%B9%EB%8C%80%EB%A1%9C489%EB%B2%88%EA%B8%B8%2010",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "남천가야밀면",
+    "matchScore": 27
+  },
+  {
+    "id": "고옥",
+    "category": "장어덮밥",
+    "name": "고옥",
+    "address": "부산 수영구 광남로 6 (남천동), 1층",
+    "menus": [
+      "민물장어덮밥 (히츠마부시)"
+    ],
+    "lat": 35.1436556,
+    "lng": 129.1096602,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EA%B3%A0%EC%98%A5%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EB%82%A8%EB%A1%9C%206",
+    "naverLink": "https://catchtable.co.kr/go_ok",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "고옥",
+    "matchScore": 31
+  },
+  {
+    "id": "공원칼국수",
+    "category": "칼국수",
+    "name": "공원칼국수",
+    "address": "부산 남구 유엔평화로 110 (대연동), 1층",
+    "menus": [
+      "물총칼국수",
+      "왕만두",
+      "미니보쌈"
+    ],
+    "lat": 35.1262302,
+    "lng": 129.0953897,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EA%B3%B5%EC%9B%90%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%B6%80%EC%82%B0%20%EB%82%A8%EA%B5%AC%20%EC%9C%A0%EC%97%94%ED%8F%89%ED%99%94%EB%A1%9C%20110",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "공원칼국수",
+    "matchScore": 31
+  },
+  {
+    "id": "도모헌",
+    "category": "카페/문화",
+    "name": "도모헌",
+    "address": "부산 수영구 황령산로7번길 16 (망미동), 舊부산시장관사",
+    "menus": [
+      "베이커리",
+      "커피",
+      "복합문화공간"
+    ],
+    "lat": 35.1470285,
+    "lng": 129.1071882,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%8F%84%EB%AA%A8%ED%97%8C%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%ED%99%A9%EB%A0%B9%EC%82%B0%EB%A1%9C7%EB%B2%88%EA%B8%B8%2016%2C%20%E8%88%8A%EB%B6%80%EC%82%B0%EC%8B%9C%EC%9E%A5%EA%B4%80%EC%82%AC",
+    "naverLink": "https://www.busan.go.kr/domoheon/index",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "도모헌",
+    "matchScore": 22
+  },
+  {
+    "id": "초량원조불백",
+    "category": "불백/노포",
+    "name": "초량원조불백",
+    "address": "부산 동구 초량로 36 (초량동), 1층",
+    "menus": [
+      "불백정식",
+      "시골밥상",
+      "돼지찌개"
+    ],
+    "lat": 35.120572,
+    "lng": 129.0385669,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%B4%88%EB%9F%89%EC%9B%90%EC%A1%B0%EB%B6%88%EB%B0%B1%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%B4%88%EB%9F%89%EB%A1%9C%2036",
+    "naverLink": "https://www.instagram.com/choryang.wonjobulbaek",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "초량원조불백",
+    "matchScore": 31
+  },
+  {
+    "id": "올선데이-광안리점",
+    "category": "카페/베이글",
+    "name": "올선데이 (광안리점)",
+    "address": "부산 수영구 광안해변로 165 (광안동), 1층",
+    "menus": [
+      "소금베이글",
+      "런던버터베이글",
+      "커피"
+    ],
+    "lat": 35.1549202,
+    "lng": 129.1204229,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%AC%EC%84%A0%EB%8D%B0%EC%9D%B4%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20165",
+    "naverLink": "http://allsunday.co.kr/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "올선데이 광안점",
+    "matchScore": 14
+  },
+  {
+    "id": "영진돼지국밥-본점",
+    "category": "국밥/노포",
+    "name": "영진돼지국밥 (본점)",
+    "address": "부산 사하구 신평로 428 (신평동), 1층",
+    "menus": [
+      "돼지국밥",
+      "수육백반",
+      "순대국밥"
+    ],
+    "lat": 35.0966461,
+    "lng": 128.9578861,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%81%EC%A7%84%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20(%EB%B3%B8%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%82%AC%ED%95%98%EA%B5%AC%20%EC%8B%A0%ED%8F%89%EB%A1%9C%20428",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "영진돼지국밥 본점",
+    "matchScore": 19
+  },
+  {
+    "id": "오소리순대",
+    "category": "순대/노포",
+    "name": "오소리순대",
+    "address": "부산 연제구 월드컵대로 162 (연산동), 1층",
+    "menus": [
+      "수백(수육백반)",
+      "순대모듬",
+      "술국"
+    ],
+    "lat": 35.1871904,
+    "lng": 129.0789834,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%A4%EC%86%8C%EB%A6%AC%EC%88%9C%EB%8C%80%20%EB%B6%80%EC%82%B0%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%8C%80%EB%A1%9C%20162",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "오소리순대",
+    "matchScore": 31
+  },
+  {
+    "id": "독도참가자미",
+    "category": "횟집/노포",
+    "name": "독도참가자미",
+    "address": "부산 연제구 고분로13번길 57 (연산동), 1층",
+    "menus": [
+      "참가자미회",
+      "참가자미물회",
+      "미역국"
+    ],
+    "lat": 35.1870384,
+    "lng": 129.077723,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%8F%85%EB%8F%84%EC%B0%B8%EA%B0%80%EC%9E%90%EB%AF%B8%20%EB%B6%80%EC%82%B0%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EA%B3%A0%EB%B6%84%EB%A1%9C13%EB%B2%88%EA%B8%B8%2057",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "독도참가자미",
+    "matchScore": 23
+  },
+  {
+    "id": "신흥관",
+    "category": "중식/노포",
+    "name": "신흥관",
+    "address": "부산 해운대구 중동1로 31-1 (중동), 1층",
+    "menus": [
+      "사천짜장",
+      "탕수육",
+      "짬뽕"
+    ],
+    "lat": 35.1626872,
+    "lng": 129.1629237,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%8B%A0%ED%9D%A5%EA%B4%80%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%20%EC%A4%91%EB%8F%991%EB%A1%9C%2031-1",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "신흥관",
+    "matchScore": 31
+  },
+  {
+    "id": "대정양곱창-본점",
+    "category": "곱창/노포",
+    "name": "대정양곱창 (본점)",
+    "address": "부산 중구 부평2길 28 (부평동2가), 1층",
+    "menus": [
+      "양곱창구이",
+      "양곱창전골"
+    ],
+    "lat": 35.0999603,
+    "lng": 129.0261022,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%8C%80%EC%A0%95%EC%96%91%EA%B3%B1%EC%B0%BD%20(%EB%B3%B8%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EB%B6%80%ED%8F%892%EA%B8%B8%2028",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/DaejungYangGobchang?from=share&type=WAITING",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "대정양곱창",
+    "matchScore": 23
+  },
+  {
+    "id": "김유순대구뽈찜",
+    "category": "대구뽈찜",
+    "name": "김유순대구뽈찜",
+    "address": "부산 남구 못골로 79-10 (대연동), 1~2층 전체",
+    "menus": [
+      "대구뽈찜"
+    ],
+    "lat": 35.1363585,
+    "lng": 129.0915168,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EA%B9%80%EC%9C%A0%EC%88%9C%EB%8C%80%EA%B5%AC%EB%BD%88%EC%B0%9C%20%EB%B6%80%EC%82%B0%20%EB%82%A8%EA%B5%AC%20%EB%AA%BB%EA%B3%A8%EB%A1%9C%2079-10",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "김유순대구뽈찜",
+    "matchScore": 23
+  },
+  {
+    "id": "자마미등갈비",
+    "category": "등갈비",
+    "name": "자마미등갈비",
+    "address": "부산 금정구 금강로 247-5 (장전동), 1층",
+    "menus": [
+      "숙성 바베큐 등갈비",
+      "인제자작나무대접밥"
+    ],
+    "lat": 35.2303499,
+    "lng": 129.0855314,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9E%90%EB%A7%88%EB%AF%B8%EB%93%B1%EA%B0%88%EB%B9%84%20%EB%B6%80%EC%82%B0%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EA%B8%88%EA%B0%95%EB%A1%9C%20247-5",
+    "naverLink": "https://blog.naver.com/gjdkssk44",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "자마미등갈비",
+    "matchScore": 23
+  },
+  {
+    "id": "둔내막국수",
+    "category": "막국수",
+    "name": "둔내막국수",
+    "address": "부산 수영구 수영로725번길 50 (광안동), 1층",
+    "menus": [
+      "메밀막국수",
+      "메밀전병",
+      "수육"
+    ],
+    "lat": 35.1685364,
+    "lng": 129.1152205,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%91%94%EB%82%B4%EB%A7%89%EA%B5%AD%EC%88%98%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EC%88%98%EC%98%81%EB%A1%9C725%EB%B2%88%EA%B8%B8%2050",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "둔내막국수",
+    "matchScore": 22
+  },
+  {
+    "id": "나룻터국수",
+    "category": "국수/노포",
+    "name": "나룻터국수",
+    "address": "부산 수영구 수영강변로 282 (망미동), 1층",
+    "menus": [
+      "잔치국수",
+      "비빔국수",
+      "도토리묵"
+    ],
+    "lat": 35.1691912,
+    "lng": 129.1207258,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%82%98%EB%A3%BB%ED%84%B0%EA%B5%AD%EC%88%98%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EC%88%98%EC%98%81%EA%B0%95%EB%B3%80%EB%A1%9C%20282",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "나룻터국수",
+    "matchScore": 18
+  },
+  {
+    "id": "소연옥-부산광안리점",
+    "category": "규카츠",
+    "name": "소연옥 (부산광안리점)",
+    "address": "부산 수영구 민락본동로19번길 54 (민락동), 1층",
+    "menus": [
+      "규카츠 정식",
+      "연어덮밥"
+    ],
+    "lat": 35.1572179,
+    "lng": 129.1222842,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%86%8C%EC%97%B0%EC%98%A5%20(%EB%B6%80%EC%82%B0%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EB%AF%BC%EB%9D%BD%EB%B3%B8%EB%8F%99%EB%A1%9C19%EB%B2%88%EA%B8%B8%2054",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/soyeonok_gwangan",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "소연옥 부산광안점",
+    "matchScore": 19
+  },
+  {
+    "id": "본전돼지국밥",
+    "category": "국밥/노포",
+    "name": "본전돼지국밥",
+    "address": "부산 동구 중앙대로214번길 3-8 (초량동), 1층",
+    "menus": [
+      "돼지국밥",
+      "순대국밥",
+      "수육"
+    ],
+    "lat": 35.1166063,
+    "lng": 129.0413729,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B3%B8%EC%A0%84%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C214%EB%B2%88%EA%B8%B8%203-8",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "본전돼지국밥",
+    "matchScore": 31
+  },
+  {
+    "id": "평산옥",
+    "category": "수육/노포",
+    "name": "평산옥",
+    "address": "부산 동구 초량상로 95 (초량동), 1층",
+    "menus": [
+      "수육",
+      "국수"
+    ],
+    "lat": 35.1143033,
+    "lng": 129.0370812,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%8F%89%EC%82%B0%EC%98%A5%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%B4%88%EB%9F%89%EC%83%81%EB%A1%9C%2095",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "평산옥",
+    "matchScore": 23
+  },
+  {
+    "id": "신발원",
+    "category": "만두/노포",
+    "name": "신발원",
+    "address": "부산 동구 대영로243번길 62 (초량동), 1층",
+    "menus": [
+      "고기만두",
+      "군만두",
+      "콩국&과자"
+    ],
+    "lat": 35.114819,
+    "lng": 129.0387077,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%8B%A0%EB%B0%9C%EC%9B%90%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EB%8C%80%EC%98%81%EB%A1%9C243%EB%B2%88%EA%B8%B8%2062",
+    "naverLink": "https://smartstore.naver.com/dsk2209",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "신발원",
+    "matchScore": 31
+  },
+  {
+    "id": "초량밀면",
+    "category": "밀면",
+    "name": "초량밀면",
+    "address": "부산 동구 중앙대로 225 (초량동), 1층",
+    "menus": [
+      "물밀면",
+      "비빔밀면",
+      "왕만두"
+    ],
+    "lat": 35.1173118,
+    "lng": 129.0406103,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%B4%88%EB%9F%89%EB%B0%80%EB%A9%B4%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C%20225",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "초량밀면",
+    "matchScore": 31
+  },
+  {
+    "id": "송원감자탕",
+    "category": "감자탕/노포",
+    "name": "송원감자탕",
+    "address": "부산 동구 중앙대로221번길 43 (초량동), 1층",
+    "menus": [
+      "감자탕",
+      "볶음밥"
+    ],
+    "lat": 35.118282,
+    "lng": 129.0407677,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%86%A1%EC%9B%90%EA%B0%90%EC%9E%90%ED%83%95%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C221%EB%B2%88%EA%B8%B8%2043",
+    "naverLink": "http://songwonfood.itrocks.kr/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "송원감자탕",
+    "matchScore": 23
+  },
+  {
+    "id": "고관함박",
+    "category": "함박스테이크",
+    "name": "고관함박",
+    "address": "부산 동구 중앙대로 349 (수정동), 1층",
+    "menus": [
+      "고관함박",
+      "함박까스",
+      "뚝배기함박"
+    ],
+    "lat": 35.1269619,
+    "lng": 129.0462809,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EA%B3%A0%EA%B4%80%ED%95%A8%EB%B0%95%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C%20349",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "고관함박",
+    "matchScore": 31
+  },
+  {
+    "id": "삼산면옥-초량점",
+    "category": "밀면",
+    "name": "삼산면옥 (초량점)",
+    "address": "부산 동구 중앙대로221번길 30 (초량동), 1층",
+    "menus": [
+      "밀면",
+      "비빔밀면",
+      "손만두"
+    ],
+    "lat": 35.1183834,
+    "lng": 129.0381861,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%82%BC%EC%82%B0%EB%A9%B4%EC%98%A5%20(%EC%B4%88%EB%9F%89%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C221%EB%B2%88%EA%B8%B8%2030",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "삼산면옥",
+    "matchScore": 23
+  },
+  {
+    "id": "통영실비",
+    "category": "실비집/포차",
+    "name": "통영실비",
+    "address": "부산 중구 부평1길 8 (부평동1가), 1층",
+    "menus": [
+      "실비 한상 차림",
+      "제철 해산물"
+    ],
+    "lat": 35.0955573,
+    "lng": 129.0228577,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%86%B5%EC%98%81%EC%8B%A4%EB%B9%84%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EB%B6%80%ED%8F%891%EA%B8%B8%208",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "통영실비",
+    "matchScore": 12
+  },
+  {
+    "id": "화전",
+    "category": "주점/노포",
+    "name": "화전",
+    "address": "부산 중구 광복로6번길 13 (부평동2가), 1층",
+    "menus": [
+      "빈대떡",
+      "모듬전",
+      "생탁"
+    ],
+    "lat": 35.2771862,
+    "lng": 129.2340684,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%99%94%EC%A0%84%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EA%B4%91%EB%B3%B5%EB%A1%9C6%EB%B2%88%EA%B8%B8%2013",
+    "naverLink": "http://부산펜션.net/theme/basic/jace_luxuryglamping.php",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "화전리 제빵소",
+    "matchScore": 12
+  },
+  {
+    "id": "새옹지마",
+    "category": "요리주점/노포",
+    "name": "새옹지마",
+    "address": "부산 중구 대청로60번길 26 (남포동2가), 1층",
+    "menus": [
+      "돌게탕",
+      "LA갈비",
+      "피조개"
+    ],
+    "lat": 35.0991386,
+    "lng": 129.0344373,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%83%88%EC%98%B9%EC%A7%80%EB%A7%88%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EB%8C%80%EC%B2%AD%EB%A1%9C60%EB%B2%88%EA%B8%B8%2026",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "새옹지마",
+    "matchScore": 18
+  },
+  {
+    "id": "자갈치시장",
+    "category": "수산시장",
+    "name": "자갈치시장",
+    "address": "부산 중구 자갈치해안로 52 (남포동4가) 일대",
+    "menus": [
+      "활어회",
+      "생선구이",
+      "꼼장어구이"
+    ],
+    "lat": 35.0967247,
+    "lng": 129.0311102,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9E%90%EA%B0%88%EC%B9%98%EC%8B%9C%EC%9E%A5%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%9E%90%EA%B0%88%EC%B9%98%ED%95%B4%EC%95%88%EB%A1%9C%2052",
+    "naverLink": "http://bisco.or.kr/jagalchimarket",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "부산자갈치시장",
+    "matchScore": 27
+  },
+  {
+    "id": "남포동-포장마차거리",
+    "category": "포차거리",
+    "name": "남포동 포장마차거리",
+    "address": "부산 중구 구덕로 28 (남포동5가, BIFF거리 일대)",
+    "menus": [
+      "LA갈비",
+      "꼼장어",
+      "똥집구이",
+      "계란말이"
+    ],
+    "lat": 35.0939356,
+    "lng": 129.0386366,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%82%A8%ED%8F%AC%EB%8F%99%20%ED%8F%AC%EC%9E%A5%EB%A7%88%EC%B0%A8%EA%B1%B0%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EA%B5%AC%EB%8D%95%EB%A1%9C%2028",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "한잔ok포장마차"
+  },
+  {
+    "id": "산더미-탕수육-보수동",
+    "category": "중식",
+    "name": "산더미 탕수육 (보수동)",
+    "address": "부산 중구 책방골목길 4-1 (보수동1가), 1층",
+    "menus": [
+      "산더미탕수육",
+      "간짜장",
+      "짬뽕"
+    ],
+    "lat": 35.1622707,
+    "lng": 129.0611822,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%82%B0%EB%8D%94%EB%AF%B8%20%ED%83%95%EC%88%98%EC%9C%A1%20(%EB%B3%B4%EC%88%98%EB%8F%99)%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%B1%85%EB%B0%A9%EA%B3%A8%EB%AA%A9%EA%B8%B8%204-1",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "산더미탕수육",
+    "matchScore": 12
+  },
+  {
+    "id": "옛날짜장-중앙동",
+    "category": "중식/노포",
+    "name": "옛날짜장 (중앙동)",
+    "address": "부산 중구 충장대로9번길 21-2 (중앙동4가), 1층",
+    "menus": [
+      "옛날짜장면",
+      "간짜장",
+      "탕수육"
+    ],
+    "lat": 35.160665,
+    "lng": 129.0595732,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%9B%EB%82%A0%EC%A7%9C%EC%9E%A5%20(%EC%A4%91%EC%95%99%EB%8F%99)%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%B6%A9%EC%9E%A5%EB%8C%80%EB%A1%9C9%EB%B2%88%EA%B8%B8%2021-2",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "옛날짜장",
+    "matchScore": 12
+  },
+  {
+    "id": "부평동-노상-찌짐집",
+    "category": "노상/전집",
+    "name": "부평동 노상 찌짐집",
+    "address": "부산 중구 부평2길 18 (부평시장 내 빈대떡 골목)",
+    "menus": [
+      "빈대떡",
+      "부추전",
+      "오징어무침"
+    ],
+    "lat": null,
+    "lng": null,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B6%80%ED%8F%89%EB%8F%99%20%EB%85%B8%EC%83%81%20%EC%B0%8C%EC%A7%90%EC%A7%91%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EB%B6%80%ED%8F%892%EA%B8%B8%2018",
+    "naverLink": null,
+    "geocodeStatus": "area"
+  },
+  {
+    "id": "창선동-노상-토스트",
+    "category": "길거리 푸드",
+    "name": "창선동 노상 토스트",
+    "address": "부산 중구 구덕로 14번길 일대 (PIFF광장 노점)",
+    "menus": [
+      "길거리 토스트",
+      "햄치즈토스트"
+    ],
+    "lat": null,
+    "lng": null,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%B0%BD%EC%84%A0%EB%8F%99%20%EB%85%B8%EC%83%81%20%ED%86%A0%EC%8A%A4%ED%8A%B8%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EA%B5%AC%EB%8D%95%EB%A1%9C%2014%EB%B2%88%EA%B8%B8",
+    "naverLink": null,
+    "geocodeStatus": "area"
+  },
+  {
+    "id": "울타리없는만두-구포본점",
+    "category": "분식/만두",
+    "name": "울타리없는만두 (구포본점)",
+    "address": "부산 북구 백양대로 1170 (구포동), 1층",
+    "menus": [
+      "통만두",
+      "군만두",
+      "왕만두",
+      "찐빵"
+    ],
+    "lat": 35.1871382,
+    "lng": 128.9905483,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9A%B8%ED%83%80%EB%A6%AC%EC%97%86%EB%8A%94%EB%A7%8C%EB%91%90%20(%EA%B5%AC%ED%8F%AC%EB%B3%B8%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EB%B6%81%EA%B5%AC%20%EB%B0%B1%EC%96%91%EB%8C%80%EB%A1%9C%201170",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "울타리없는만두",
+    "matchScore": 16
+  },
+  {
+    "id": "퍼니비어-광안리점",
+    "category": "펍/맥주",
+    "name": "퍼니비어 (광안리점)",
+    "address": "부산 수영구 광안해변로 193 (광안동), 1층",
+    "menus": [
+      "피자",
+      "버팔로윙",
+      "칵테일",
+      "크래프트 비어"
+    ],
+    "lat": 35.150587,
+    "lng": 129.1158825,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%8D%BC%EB%8B%88%EB%B9%84%EC%96%B4%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20193",
+    "naverLink": "https://www.instagram.com/funnybeer_",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "퍼니비어 광안리점",
+    "matchScore": 23
+  },
+  {
+    "id": "부단-광안리점",
+    "category": "요리주점",
+    "name": "부단 (광안리점)",
+    "address": "부산 수영구 광안로61번길 60 (민락동), 2층",
+    "menus": [
+      "순도리탕",
+      "치즈불고기파전",
+      "핫플 술집"
+    ],
+    "lat": 35.1558775,
+    "lng": 129.0604081,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B6%80%EB%8B%A8%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%EB%A1%9C61%EB%B2%88%EA%B8%B8%2060",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/budan_busan",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "부단",
+    "matchScore": 16
+  },
+  {
+    "id": "융캉찌에-서면전포점",
+    "category": "대만음식",
+    "name": "융캉찌에 (서면전포점)",
+    "address": "부산 부산진구 서전로58번길 32 (전포동), 1층",
+    "menus": [
+      "우육면",
+      "탄탄면",
+      "가지튀김"
+    ],
+    "lat": 35.1601781,
+    "lng": 129.0620462,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9C%B5%EC%BA%89%EC%B0%8C%EC%97%90%20(%EC%84%9C%EB%A9%B4%EC%A0%84%ED%8F%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C58%EB%B2%88%EA%B8%B8%2032",
+    "naverLink": "https://app.catchtable.co.kr/ct/shop/Z6VULjCGXBn4JjHJWATHTQ",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "융캉찌에 서면점",
+    "matchScore": 18
+  },
+  {
+    "id": "오사마리-남포점",
+    "category": "요리주점/노포",
+    "name": "오사마리 (남포점)",
+    "address": "부산 중구 광복로6번길 5 (부평동2가), 1층",
+    "menus": [
+      "스지아롱사태전골",
+      "한우육회",
+      "닭볶음탕"
+    ],
+    "lat": 35.1001369,
+    "lng": 129.0255795,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%A4%EC%82%AC%EB%A7%88%EB%A6%AC%20(%EB%82%A8%ED%8F%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EA%B4%91%EB%B3%B5%EB%A1%9C6%EB%B2%88%EA%B8%B8%205",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "오사마리",
+    "matchScore": 23
+  },
+  {
+    "id": "포포스탠드",
+    "category": "카페/디저트",
+    "name": "포포스탠드",
+    "address": "부산 부산진구 동성로71번길 31 (전포동), 1층",
+    "menus": [
+      "휘낭시에",
+      "에그타르트",
+      "구움과자 전문점"
+    ],
+    "lat": 35.1488645,
+    "lng": 129.1138221,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%8F%AC%ED%8F%AC%EC%8A%A4%ED%83%A0%EB%93%9C%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%84%B1%EB%A1%9C71%EB%B2%88%EA%B8%B8%2031",
+    "naverLink": "https://www.instagram.com/popo_stand/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "포포스탠드",
+    "matchScore": 12
+  },
+  {
+    "id": "코닝크리머리",
+    "category": "카페/젤라또",
+    "name": "코닝크리머리",
+    "address": "부산 부산진구 서전로68번길 51 (전포동), 1층",
+    "menus": [
+      "수제 젤라또",
+      "소르베",
+      "감성 디저트 카페"
+    ],
+    "lat": 35.1581597,
+    "lng": 129.1152808,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%BD%94%EB%8B%9D%ED%81%AC%EB%A6%AC%EB%A8%B8%EB%A6%AC%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C68%EB%B2%88%EA%B8%B8%2051",
+    "naverLink": "https://www.instagram.com/coneing_creamery",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "코닝크리머리",
+    "matchScore": 12
+  },
+  {
+    "id": "코지모지-cozymozy",
+    "category": "소품샵",
+    "name": "코지모지 (cozymozy)",
+    "address": "부산 부산진구 전포대로223번길 14-1 (전포동), 2층",
+    "menus": [
+      "미니 버드 키링",
+      "인테리어 소품",
+      "잡화"
+    ],
+    "lat": 35.1567532,
+    "lng": 129.1192611,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%BD%94%EC%A7%80%EB%AA%A8%EC%A7%80%20(cozymozy)%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A0%84%ED%8F%AC%EB%8C%80%EB%A1%9C223%EB%B2%88%EA%B8%B8%2014-1",
+    "naverLink": "http://cosymosy.co.kr",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "코지모지",
+    "matchScore": 12
+  },
+  {
+    "id": "바닷마을과자점",
+    "category": "디저트/제과",
+    "name": "바닷마을과자점",
+    "address": "부산 수영구 광안해변로295번길 4-5 (민락동), 1층",
+    "menus": [
+      "밀폐유",
+      "구움과자",
+      "타르트 (예약제)"
+    ],
+    "lat": 35.1460407,
+    "lng": 129.1141143,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B0%94%EB%8B%B7%EB%A7%88%EC%9D%84%EA%B3%BC%EC%9E%90%EC%A0%90%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C295%EB%B2%88%EA%B8%B8%204-5",
+    "naverLink": "http://www.instagram.com/seatown_bakery",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "바닷마을과자점",
+    "matchScore": 18
+  },
+  {
+    "id": "살몬브라더스",
+    "category": "일식/연어",
+    "name": "살몬브라더스",
+    "address": "부산 부산진구 서전로10번길 31-5 (부전동), 1층",
+    "menus": [
+      "연어사시미",
+      "연어타다끼",
+      "연어파스타"
+    ],
+    "lat": 35.1552768,
+    "lng": 129.1176707,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%82%B4%EB%AA%AC%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C10%EB%B2%88%EA%B8%B8%2031-5",
+    "naverLink": "https://sb",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "살몬 브라더스 본점",
+    "matchScore": 8
+  },
+  {
+    "id": "오프레-aux-frais",
+    "category": "카페/디저트",
+    "name": "오프레 (Aux Frais)",
+    "address": "부산 부산진구 전포대로186번길 36 (전포동), 1층",
+    "menus": [
+      "파르페",
+      "무스케이크",
+      "감성 디저트 바"
+    ],
+    "lat": 35.1538163,
+    "lng": 129.1147765,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%98%A4%ED%94%84%EB%A0%88%20(Aux%20Frais)%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A0%84%ED%8F%AC%EB%8C%80%EB%A1%9C186%EB%B2%88%EA%B8%B8%2036",
+    "naverLink": "https://www.instagram.com/aupres.opre",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "오프레",
+    "matchScore": 12
+  },
+  {
+    "id": "주책공사",
+    "category": "북카페/책방",
+    "name": "주책공사",
+    "address": "부산 중구 대청로 57-1 (대청동4가), 1층",
+    "menus": [
+      "독립서점",
+      "동네책방",
+      "커피 및 음료"
+    ],
+    "lat": 35.1584146,
+    "lng": 129.1266472,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%A3%BC%EC%B1%85%EA%B3%B5%EC%82%AC%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EB%8C%80%EC%B2%AD%EB%A1%9C%2057-1",
+    "naverLink": "https://lordbook04.com/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "주책공사",
+    "matchScore": 12
+  },
+  {
+    "id": "동경밥상",
+    "category": "장어덮밥",
+    "name": "동경밥상",
+    "address": "부산 수영구 광남로 48 (광안동), 1층",
+    "menus": [
+      "민물장어덮밥(우나쥬",
+      "히츠마부시)"
+    ],
+    "lat": 35.1483966,
+    "lng": 129.113852,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%8F%99%EA%B2%BD%EB%B0%A5%EC%83%81%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EB%82%A8%EB%A1%9C%2048",
+    "naverLink": "http://www.instagram.com/begoing22",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "동경밥상 본점",
+    "matchScore": 14
+  },
+  {
+    "id": "빌리진-서면",
+    "category": "펍/라운지",
+    "name": "빌리진 (서면)",
+    "address": "부산 부산진구 서전로10번길 31-8 (부전동), 1층",
+    "menus": [
+      "칵테일",
+      "위스키",
+      "뮤직 펍 & 라운지"
+    ],
+    "lat": 35.1551931,
+    "lng": 129.0601514,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B9%8C%EB%A6%AC%EC%A7%84%20(%EC%84%9C%EB%A9%B4)%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C10%EB%B2%88%EA%B8%B8%2031-8",
+    "naverLink": "https://www.instagram.com/billiejean.sm",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "빌리진 서면",
+    "matchScore": 23
+  },
+  {
+    "id": "청춘조개-광안리직영점",
+    "category": "조개구이",
+    "name": "청춘조개 (광안리직영점)",
+    "address": "부산 수영구 광안해변로 199 (광안동), 2층",
+    "menus": [
+      "명품조개구이 무한리필",
+      "가리비구이"
+    ],
+    "lat": 35.1482334,
+    "lng": 129.1142817,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%B2%AD%EC%B6%98%EC%A1%B0%EA%B0%9C%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A7%81%EC%98%81%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20199",
+    "naverLink": "https://www.instagram.com/cheongchunjogae.official",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "청춘조개 광안리본점",
+    "matchScore": 14
+  },
+  {
+    "id": "민생주",
+    "category": "요리주점",
+    "name": "민생주",
+    "address": "부산 부산진구 동천로95번길 11 (부전동), 1층",
+    "menus": [
+      "전통주",
+      "한식 퓨전 안주",
+      "요리주점"
+    ],
+    "lat": 35.1561229,
+    "lng": 129.1243299,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%AF%BC%EC%83%9D%EC%A3%BC%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EB%8F%99%EC%B2%9C%EB%A1%9C95%EB%B2%88%EA%B8%B8%2011",
+    "naverLink": "https://www.instagram.com/minsaengju",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "민생주",
+    "matchScore": 12
+  },
+  {
+    "id": "장소-수영",
+    "category": "요리주점",
+    "name": "장소 (수영)",
+    "address": "부산 수영구 연수로410번길 38 (망미동), 1층",
+    "menus": [
+      "스지아롱사태전골",
+      "육회",
+      "감성 술집"
+    ],
+    "lat": 35.1547253,
+    "lng": 129.1199263,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%9E%A5%EC%86%8C%20(%EC%88%98%EC%98%81)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EC%97%B0%EC%88%98%EB%A1%9C410%EB%B2%88%EA%B8%B8%2038",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "우부드 인 광안",
+    "matchScore": 6
+  },
+  {
+    "id": "두트밀즈-dut-meals",
+    "category": "카페/디저트",
+    "name": "두트밀즈 (DUT MEALS)",
+    "address": "부산 부산진구 서전로68번길 51 (전포동), 1층",
+    "menus": [
+      "에스프레소",
+      "디저트",
+      "힙한 감성 카페"
+    ],
+    "lat": 35.1557272,
+    "lng": 129.1172591,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%91%90%ED%8A%B8%EB%B0%80%EC%A6%88%20(DUT%20MEALS)%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C68%EB%B2%88%EA%B8%B8%2051",
+    "naverLink": "https://www.instagram.com/doot.meals?igsh=cmR5MTQ4cXBhYmFx",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "두트밀즈",
+    "matchScore": 12
+  },
+  {
+    "id": "아로하광안",
+    "category": "와인바/디저트",
+    "name": "아로하광안",
+    "address": "부산 수영구 광안해변로 179 (광안동), 2층",
+    "menus": [
+      "와인",
+      "하이볼",
+      "치즈플래터",
+      "오션뷰"
+    ],
+    "lat": 35.1547253,
+    "lng": 129.1199263,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%95%84%EB%A1%9C%ED%95%98%EA%B4%91%EC%95%88%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20179",
+    "naverLink": "https://www.instagram.com/gwangan_aloha/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "아로하광안",
+    "matchScore": 26
+  },
+  {
+    "id": "석화연",
+    "category": "고깃집/구이",
+    "name": "석화연",
+    "address": "부산 수영구 민락수변로 239 (민락동), 2층",
+    "menus": [
+      "숙성 소고기 숯불구이",
+      "삼겹살"
+    ],
+    "lat": 35.1520705,
+    "lng": 129.116959,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%84%9D%ED%99%94%EC%97%B0%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EB%AF%BC%EB%9D%BD%EC%88%98%EB%B3%80%EB%A1%9C%20239",
+    "naverLink": "https://www.instagram.com/sukhwayeon",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "석화연 부산 광안 본점",
+    "matchScore": 14
+  },
+  {
+    "id": "네모네-광안리점",
+    "category": "소품샵/기프트",
+    "name": "네모네 (광안리점)",
+    "address": "부산 수영구 광안해변로 255 (민락동), 1층",
+    "menus": [
+      "캐릭터 소품",
+      "아이디어 상품",
+      "잡화"
+    ],
+    "lat": 35.1521233,
+    "lng": 129.1170044,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%84%A4%EB%AA%A8%EB%84%A4%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20255",
+    "naverLink": "https://www.instagram.com/gwangan_beachpark/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "광안비치파크X사철야장",
+    "matchScore": 10
+  },
+  {
+    "id": "프론트커피",
+    "category": "카페/커피",
+    "name": "프론트커피",
+    "address": "부산 부산진구 전포대로176번길 23 (전포동), 1층",
+    "menus": [
+      "필터커피",
+      "크루아상",
+      "분위기 좋은 카페"
+    ],
+    "lat": 35.1547253,
+    "lng": 129.1199263,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A0%84%ED%8F%AC%EB%8C%80%EB%A1%9C176%EB%B2%88%EA%B8%B8%2023",
+    "naverLink": "https://www.instagram.com/frontcoffee_",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "프론트커피",
+    "matchScore": 16
+  },
+  {
+    "id": "까사부사노-광안리점",
+    "category": "에스프레소 바",
+    "name": "까사부사노 (광안리점)",
+    "address": "부산 수영구 광안해변로 179 (광안동), 1층",
+    "menus": [
+      "에스프레소",
+      "칵테일",
+      "라운지 바"
+    ],
+    "lat": 35.1505792,
+    "lng": 129.1159231,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EA%B9%8C%EC%82%AC%EB%B6%80%EC%82%AC%EB%85%B8%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20179",
+    "naverLink": "http://www.casabusano.com/",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "까사 부사노 광안점",
+    "matchScore": 27
+  },
+  {
+    "id": "소담-부산역점",
+    "category": "한식/보쌈",
+    "name": "소담 (부산역점)",
+    "address": "부산 동구 중앙대로231번길 7 (초량동), 1층",
+    "menus": [
+      "마늘보쌈",
+      "보쌈정식",
+      "칼국수"
+    ],
+    "lat": 35.1131861,
+    "lng": 129.0400799,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EC%86%8C%EB%8B%B4%20(%EB%B6%80%EC%82%B0%EC%97%AD%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C231%EB%B2%88%EA%B8%B8%207",
+    "naverLink": "https://www.instagram.com/sodam_bs",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "소담",
+    "matchScore": 27
+  },
+  {
+    "id": "문희횟집-동구",
+    "category": "횟집/노포",
+    "name": "문희횟집 (동구)",
+    "address": "부산 동구 초량상로 102 (초량동), 1층",
+    "menus": [
+      "자연산 활어회",
+      "참가자미회",
+      "매운탕"
+    ],
+    "lat": 35.1129074,
+    "lng": 128.931819,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%AC%B8%ED%9D%AC%ED%9A%9F%EC%A7%91%20(%EB%8F%99%EA%B5%AC)%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%B4%88%EB%9F%89%EC%83%81%EB%A1%9C%20102",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "문희횟집",
+    "matchScore": 12
+  },
+  {
+    "id": "별이빛나는밤에-광안리점",
+    "category": "감성주점/포차",
+    "name": "별이빛나는밤에 (광안리점)",
+    "address": "부산 수영구 광안해변로 199 (광안동), 지하 1층",
+    "menus": [
+      "복고풍 음악",
+      "안주류",
+      "술집 (별밤)"
+    ],
+    "lat": 35.0837461,
+    "lng": 128.9032665,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%B3%84%EC%9D%B4%EB%B9%9B%EB%82%98%EB%8A%94%EB%B0%A4%EC%97%90%20(%EA%B4%91%EC%95%88%EB%A6%AC%EC%A0%90)%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EC%95%88%ED%95%B4%EB%B3%80%EB%A1%9C%20199%2C%20%EC%A7%80%ED%95%98%201%EC%B8%B5",
+    "naverLink": "https://blog.naver.com/starbame",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "별이빛나는밤에",
+    "matchScore": 12
+  },
+  {
+    "id": "동래시장",
+    "category": "전통시장",
+    "name": "동래시장",
+    "address": "부산 동래구 동래시장길 14 (복산동) 일대",
+    "menus": [
+      "칼국수 골목",
+      "파전",
+      "신가네 떡볶이 등"
+    ],
+    "lat": 35.2037673,
+    "lng": 129.0859268,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%8F%99%EB%9E%98%EC%8B%9C%EC%9E%A5%20%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EB%8F%99%EB%9E%98%EC%8B%9C%EC%9E%A5%EA%B8%B8%2014",
+    "naverLink": null,
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "동래시장",
+    "matchScore": 26
+  },
+  {
+    "id": "민생아구찜",
+    "category": "아구찜/노포",
+    "name": "민생아구찜",
+    "address": "부산 수영구 수영로702번길 28 (광안동), 1층",
+    "menus": [
+      "생아구찜",
+      "아구수육",
+      "감자사리"
+    ],
+    "lat": 35.1467052,
+    "lng": 129.1136922,
+    "naverMapUrl": "https://map.naver.com/v5/search/%EB%AF%BC%EC%83%9D%EC%95%84%EA%B5%AC%EC%B0%9C%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EC%88%98%EC%98%81%EB%A1%9C702%EB%B2%88%EA%B8%B8%2028",
+    "naverLink": "https://www.instagram.com/minsaengagujjim",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "민생아구찜",
+    "matchScore": 18
+  },
+  {
+    "id": "희자도금-서면",
+    "category": "요리주점",
+    "name": "희자도금 (서면)",
+    "address": "부산 부산진구 서전로10번길 31-5 (부전동), 1층",
+    "menus": [
+      "숯불 닭구이",
+      "전골류",
+      "감성 한식 주점"
+    ],
+    "lat": 35.1571361,
+    "lng": 129.0602108,
+    "naverMapUrl": "https://map.naver.com/v5/search/%ED%9D%AC%EC%9E%90%EB%8F%84%EA%B8%88%20(%EC%84%9C%EB%A9%B4)%20%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EC%A0%84%EB%A1%9C10%EB%B2%88%EA%B8%B8%2031-5",
+    "naverLink": "https://www.instagram.com/ssngzim",
+    "geocodeStatus": "ok",
+    "naverMatchTitle": "희자도금",
+    "matchScore": 23
+  }
+]

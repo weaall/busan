@@ -14,9 +14,7 @@ export function SectionHeader({ title, description, count }: SectionHeaderProps)
         )}
       </div>
       {count != null && (
-        <span className="shrink-0 rounded-full bg-toss-blue/10 px-2.5 py-1 text-xs font-semibold text-toss-blue">
-          {count}곳
-        </span>
+        <span className="shrink-0 text-xs text-toss-muted">{count}곳</span>
       )}
     </div>
   );

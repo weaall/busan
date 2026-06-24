@@ -13,10 +13,9 @@ export function StarRating({ rating, reviewCount, naverLink }: StarRatingProps) 
         href={naverLink}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-1 text-xs text-toss-muted hover:text-toss-blue transition-colors"
+        className="inline-flex items-center gap-1 text-xs text-toss-muted underline-offset-2 hover:underline"
         onClick={(e) => e.stopPropagation()}
       >
-        <Star className="size-3.5" />
         네이버에서 별점 확인
       </a>
     );
@@ -35,16 +34,18 @@ export function StarRating({ rating, reviewCount, naverLink }: StarRatingProps) 
               key={i}
               className={`size-3.5 ${
                 filled
-                  ? "fill-amber-400 text-amber-400"
-                  : "fill-transparent text-gray-300"
+                  ? "fill-toss-text text-toss-text"
+                  : "fill-transparent text-toss-muted/40"
               }`}
             />
           );
         })}
       </div>
-      <span className="text-sm font-semibold text-toss-text">{rating.toFixed(1)}</span>
+      <span className="text-sm font-medium text-toss-text">{rating.toFixed(1)}</span>
       {reviewCount != null && (
-        <span className="text-xs text-toss-muted">리뷰 {reviewCount.toLocaleString()}</span>
+        <span className="text-xs text-toss-muted">
+          리뷰 {reviewCount.toLocaleString()}
+        </span>
       )}
     </div>
   );

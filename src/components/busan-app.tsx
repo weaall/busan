@@ -1,17 +1,21 @@
 "use client";
 
+import { BottomActionBar } from "@/components/bottom-action-bar";
+import { CategoryFilter } from "@/components/category-filter";
 import { NaverMap } from "@/components/naver-map";
 import { RestaurantCard } from "@/components/restaurant-card";
 import { SearchBar } from "@/components/search-bar";
 import { SectionHeader } from "@/components/section-header";
 import { TripHero } from "@/components/trip-hero";
-import { Button } from "@/components/ui/button";
 import { tripMembers } from "@/data/trip";
 import { useGeolocation } from "@/hooks/use-geolocation";
+import { CATEGORY_GROUPS, getCategoryGroupId } from "@/lib/categories";
 import { getDistanceMeters } from "@/lib/distance";
 import type { RestaurantWithLocation } from "@/lib/types";
-import { MapPin, RefreshCw, UtensilsCrossed } from "lucide-react";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { List, Map, MapPin, RefreshCw, UtensilsCrossed } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+
+type ViewMode = "map" | "list";
 
 function matchesSearch(restaurant: RestaurantWithLocation, query: string) {
   const q = query.trim().toLowerCase();
@@ -32,10 +36,14 @@ function matchesSearch(restaurant: RestaurantWithLocation, query: string) {
 export function BusanApp() {
   const { position, status, error, requestLocation } = useGeolocation();
   const [search, setSearch] = useState("");
+  const [categoryId, setCategoryId] = useState("all");
+  const [viewMode, setViewMode] = useState<ViewMode>("list");
+  const [mapOpen, setMapOpen] = useState(false);
   const [restaurants, setRestaurants] = useState<RestaurantWithLocation[]>([]);
   const [selectedId, setSelectedId] = useState<string | undefined>();
   const [loadingData, setLoadingData] = useState(true);
   const [apiWarning, setApiWarning] = useState(false);
+  const listRef = useRef<HTMLDivElement>(null);
 
   const fetchRestaurants = useCallback(async () => {
     setLoadingData(true);
@@ -49,10 +57,10 @@ export function BusanApp() {
       const response = await fetch(`/api/restaurants?${params}`);
       const data = (await response.json()) as {
         restaurants: RestaurantWithLocation[];
-        hasNaverKeys: boolean;
+        hasMapKey: boolean;
       };
 
-      setApiWarning(!data.hasNaverKeys);
+      setApiWarning(!data.hasMapKey);
       setRestaurants(data.restaurants);
     } catch {
       setRestaurants([]);
@@ -65,16 +73,38 @@ export function BusanApp() {
     fetchRestaurants();
   }, [fetchRestaurants]);
 
-  const sortedRestaurants = useMemo(() => {
-    const withDistance = restaurants.map((r) => ({
+  const restaurantsWithDistance = useMemo(() => {
+    return restaurants.map((r) => ({
       ...r,
       distanceMeters:
         position != null
           ? getDistanceMeters(position.lat, position.lng, r.lat, r.lng)
           : null,
     }));
+  }, [restaurants, position]);
 
-    const filtered = withDistance.filter((r) => matchesSearch(r, search));
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: restaurantsWithDistance.length };
+    for (const r of restaurantsWithDistance) {
+      const gid = getCategoryGroupId(r.category);
+      counts[gid] = (counts[gid] ?? 0) + 1;
+    }
+    return counts;
+  }, [restaurantsWithDistance]);
+
+  const sortedRestaurants = useMemo(() => {
+    const group = CATEGORY_GROUPS.find((g) => g.id === categoryId);
+
+    const filtered = restaurantsWithDistance.filter((r) => {
+      if (!matchesSearch(r, search)) return false;
+      if (categoryId === "all") return true;
+      if (categoryId === "other") {
+        return !CATEGORY_GROUPS.some(
+          (g) => g.id !== "all" && g.id !== "other" && g.match(r.category),
+        );
+      }
+      return group?.match(r.category) ?? true;
+    });
 
     if (position) {
       return filtered.sort(
@@ -83,138 +113,186 @@ export function BusanApp() {
     }
 
     return filtered;
-  }, [restaurants, position, search]);
+  }, [restaurantsWithDistance, position, search, categoryId]);
 
   const selectedRestaurant = sortedRestaurants.find((r) => r.id === selectedId);
 
+  const handleSelect = useCallback((id: string) => {
+    setSelectedId(id);
+    setViewMode("list");
+    requestAnimationFrame(() => {
+      document.getElementById(`restaurant-${id}`)?.scrollIntoView({
+        behavior: "smooth",
+        block: "center",
+      });
+    });
+  }, []);
+
+  const showBottomBar = Boolean(selectedRestaurant);
+
   return (
-    <div className="mx-auto min-h-screen max-w-lg pb-12">
-      <div className="bg-toss-bg px-5 pt-6">
+    <div className={`mx-auto min-h-screen max-w-lg ${showBottomBar ? "pb-36" : "pb-8"}`}>
+      <div className="px-5 pt-6">
         <TripHero />
-
-        <div className="mt-5">
-          <SearchBar value={search} onChange={setSearch} />
-        </div>
-
-        <div className="mt-3 flex items-center justify-between gap-2 rounded-2xl bg-white px-4 py-3 shadow-sm ring-1 ring-black/5">
-          <div className="flex min-w-0 items-center gap-2 text-sm">
-            <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-toss-blue/10">
-              <MapPin className="size-4 text-toss-blue" />
-            </div>
-            <div className="min-w-0">
-              {status === "loading" && (
-                <p className="text-toss-subtext">위치 확인 중...</p>
-              )}
-              {status === "success" && position && (
-                <>
-                  <p className="font-medium text-toss-text">내 위치 기준</p>
-                  <p className="truncate text-xs text-toss-muted">
-                    가까운 순 · {sortedRestaurants.length}곳
-                  </p>
-                </>
-              )}
-              {status === "error" && (
-                <p className="text-xs text-amber-700">{error}</p>
-              )}
-            </div>
-          </div>
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={requestLocation}
-            className="shrink-0 rounded-xl text-toss-blue hover:bg-toss-blue/10 hover:text-toss-blue"
-          >
-            <RefreshCw className="size-4" />
-          </Button>
-        </div>
       </div>
 
-      <main className="mt-5 space-y-6 px-5">
-        {apiWarning && (
-          <div className="rounded-2xl bg-amber-50 px-4 py-3 text-sm text-amber-800 ring-1 ring-amber-200">
-            네이버 API 키가 없어 기본 좌표로 표시돼요. `.env.local` 설정을
-            확인해 주세요.
-          </div>
-        )}
+      <header className="sticky top-0 z-20 bg-toss-bg/95 px-5 pb-3 pt-3 backdrop-blur">
+        <SearchBar value={search} onChange={setSearch} />
 
-        <section className="space-y-3">
-          <SectionHeader title="지도" description="탭하면 아래 맛집이 선택돼요" />
-          <div className="overflow-hidden rounded-3xl shadow-sm ring-1 ring-black/5">
-            <NaverMap
-              restaurants={sortedRestaurants}
-              userLat={position?.lat}
-              userLng={position?.lng}
-              selectedId={selectedId}
-              onSelect={setSelectedId}
-            />
+        <div className="mt-3 flex items-center gap-2 rounded-2xl bg-white px-3 py-2.5 ring-1 ring-black/5">
+          <MapPin className="size-4 shrink-0 text-toss-muted" />
+          <div className="min-w-0 flex-1 text-sm">
+            {status === "loading" && (
+              <p className="text-toss-subtext">위치 확인 중...</p>
+            )}
+            {status === "success" && position && (
+              <p className="text-toss-subtext">
+                가까운 순 · <span className="font-medium text-toss-text">{sortedRestaurants.length}곳</span>
+              </p>
+            )}
+            {status === "error" && (
+              <p className="text-xs text-toss-subtext">{error}</p>
+            )}
+            {status === "success" && !position && (
+              <p className="text-toss-muted">위치 허용 시 거리순 정렬</p>
+            )}
           </div>
-        </section>
-
-        {selectedRestaurant?.naverLink && (
-          <a
-            href={selectedRestaurant.naverLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 rounded-2xl bg-toss-blue py-4 text-sm font-semibold text-white shadow-md shadow-toss-blue/25 transition active:scale-[0.98] hover:bg-[#1B64DA]"
+          <button
+            type="button"
+            onClick={requestLocation}
+            className="flex h-10 min-w-10 items-center justify-center rounded-xl bg-toss-bg text-toss-subtext active:bg-black/5"
+            aria-label="위치 새로고침"
           >
-            <MapPin className="size-4" />
-            {selectedRestaurant.name} · 네이버 지도에서 보기
-          </a>
+            <RefreshCw className="size-4" />
+          </button>
+        </div>
+
+        <div className="mt-3">
+          <CategoryFilter
+            value={categoryId}
+            onChange={setCategoryId}
+            counts={categoryCounts}
+          />
+        </div>
+
+        <div className="mt-3 flex rounded-2xl bg-white p-1 ring-1 ring-black/5">
+          <button
+            type="button"
+            onClick={() => {
+              setViewMode("list");
+              setMapOpen(false);
+            }}
+            className={`flex flex-1 items-center justify-center gap-1.5 rounded-xl py-2.5 text-sm font-medium ${
+              viewMode === "list" && !mapOpen
+                ? "bg-toss-text text-white"
+                : "text-toss-subtext"
+            }`}
+          >
+            <List className="size-4" />
+            리스트
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setViewMode("map");
+              setMapOpen(true);
+            }}
+            className={`flex flex-1 items-center justify-center gap-1.5 rounded-xl py-2.5 text-sm font-medium ${
+              viewMode === "map" || mapOpen
+                ? "bg-toss-text text-white"
+                : "text-toss-subtext"
+            }`}
+          >
+            <Map className="size-4" />
+            지도
+          </button>
+        </div>
+      </header>
+
+      <main className="space-y-4 px-5 pt-4">
+        {apiWarning && (
+          <div className="rounded-2xl bg-white px-4 py-3 text-xs text-toss-muted ring-1 ring-black/5">
+            지도 표시에 Maps API 키가 필요해요. 맛집 목록은 정상이에요.
+          </div>
         )}
 
-        <section className="space-y-3">
+        {(viewMode === "map" || mapOpen) && (
+          <section className="space-y-2">
+            <div className="flex items-center justify-between">
+              <SectionHeader title="지도" description="마커 탭 → 리스트에서 선택" />
+              {viewMode === "list" && (
+                <button
+                  type="button"
+                  onClick={() => setMapOpen(false)}
+                  className="text-xs text-toss-muted underline-offset-2 hover:underline"
+                >
+                  접기
+                </button>
+              )}
+            </div>
+            <div className="overflow-hidden rounded-2xl ring-1 ring-black/5">
+              <NaverMap
+                restaurants={sortedRestaurants}
+                userLat={position?.lat}
+                userLng={position?.lng}
+                selectedId={selectedId}
+                onSelect={handleSelect}
+              />
+            </div>
+          </section>
+        )}
+
+        <section ref={listRef} className="space-y-3">
           <SectionHeader
             title="맛집 리스트"
             description={
-              position
-                ? "가까운 순으로 정렬됐어요"
-                : "위치 허용하면 거리순으로 볼 수 있어요"
+              position ? "가까운 순" : "위치 허용하면 거리순"
             }
             count={sortedRestaurants.length}
           />
 
           {loadingData ? (
             <div className="space-y-3">
-              {[1, 2].map((i) => (
+              {[1, 2, 3].map((i) => (
                 <div
                   key={i}
-                  className="h-40 animate-pulse rounded-3xl bg-white ring-1 ring-black/5"
+                  className="h-32 animate-pulse rounded-2xl bg-white ring-1 ring-black/5"
                 />
               ))}
             </div>
           ) : sortedRestaurants.length === 0 ? (
-            <div className="flex flex-col items-center rounded-3xl bg-white px-4 py-12 text-center ring-1 ring-black/5">
-              <div className="mb-3 flex size-14 items-center justify-center rounded-2xl bg-toss-bg">
-                <UtensilsCrossed className="size-6 text-toss-muted" />
-              </div>
+            <div className="flex flex-col items-center rounded-2xl bg-white px-4 py-12 text-center ring-1 ring-black/5">
+              <UtensilsCrossed className="mb-3 size-8 text-toss-muted" />
               <p className="font-medium text-toss-text">검색 결과가 없어요</p>
               <p className="mt-1 text-sm text-toss-muted">
-                다른 키워드로 찾아보세요
+                다른 카테고리나 키워드로 찾아보세요
               </p>
             </div>
           ) : (
             <div className="space-y-3">
-              {sortedRestaurants.map((restaurant, index) => (
-                <RestaurantCard
-                  key={restaurant.id}
-                  restaurant={restaurant}
-                  rank={position ? index + 1 : undefined}
-                  isSelected={selectedId === restaurant.id}
-                  onSelect={() => setSelectedId(restaurant.id)}
-                />
+              {sortedRestaurants.map((restaurant) => (
+                <div key={restaurant.id} id={`restaurant-${restaurant.id}`}>
+                  <RestaurantCard
+                    restaurant={restaurant}
+                    isSelected={selectedId === restaurant.id}
+                    onSelect={() => setSelectedId(restaurant.id)}
+                  />
+                </div>
               ))}
             </div>
           )}
         </section>
 
-        <footer className="rounded-3xl bg-white px-5 py-5 text-center ring-1 ring-black/5">
-          <p className="text-xs font-medium text-toss-muted">BUSAN TRIP</p>
-          <p className="mt-2 text-sm text-toss-subtext">
+        <footer className="py-4 text-center">
+          <p className="text-xs text-toss-muted">
             {tripMembers.map((m) => m.name).join(" · ")}
           </p>
-          <p className="mt-1 text-xs text-toss-muted">맛있게 놀자 🍜</p>
         </footer>
       </main>
+
+      {selectedRestaurant && (
+        <BottomActionBar restaurant={selectedRestaurant} />
+      )}
     </div>
   );
 }

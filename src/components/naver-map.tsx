@@ -1,5 +1,6 @@
 "use client";
 
+import { formatDistance } from "@/lib/distance";
 import type { RestaurantWithLocation } from "@/lib/types";
 import Script from "next/script";
 import { useEffect, useRef, useState } from "react";
@@ -10,6 +11,55 @@ interface NaverMapProps {
   userLng?: number;
   selectedId?: string;
   onSelect?: (id: string) => void;
+}
+
+function buildMarkerHtml(
+  restaurant: RestaurantWithLocation,
+  isSelected: boolean,
+) {
+  const distanceLabel =
+    restaurant.distanceMeters != null
+      ? formatDistance(restaurant.distanceMeters)
+      : null;
+
+  const bg = isSelected ? "#3182F6" : "#FFFFFF";
+  const textColor = isSelected ? "#FFFFFF" : "#191F28";
+  const subColor = isSelected ? "rgba(255,255,255,.85)" : "#8B95A1";
+  const border = isSelected ? "#3182F6" : "#E5E8EB";
+  const name = restaurant.name.length > 8
+    ? `${restaurant.name.slice(0, 8)}…`
+    : restaurant.name;
+
+  return `
+    <div style="display:flex;flex-direction:column;align-items:center;transform:translateY(-4px)">
+      <div style="
+        background:${bg};
+        color:${textColor};
+        border:1.5px solid ${border};
+        border-radius:10px;
+        padding:5px 9px;
+        box-shadow:0 1px 4px rgba(0,0,0,.08);
+        font-family:Pretendard,-apple-system,sans-serif;
+        white-space:nowrap;
+        min-width:52px;
+        text-align:center;
+      ">
+        <div style="font-size:11px;font-weight:600;line-height:1.3;color:${textColor}">${name}</div>
+        ${
+          distanceLabel
+            ? `<div style="font-size:11px;font-weight:600;margin-top:1px;color:${subColor}">${distanceLabel}</div>`
+            : `<div style="font-size:10px;font-weight:500;margin-top:1px;color:${subColor}">거리 미확인</div>`
+        }
+      </div>
+      <div style="
+        width:0;height:0;
+        border-left:5px solid transparent;
+        border-right:5px solid transparent;
+        border-top:6px solid ${border};
+        margin-top:-1px;
+      "></div>
+    </div>
+  `;
 }
 
 export function NaverMap({
@@ -65,22 +115,25 @@ export function NaverMap({
         title: "내 위치",
         icon: {
           content:
-            '<div style="width:16px;height:16px;background:#3182F6;border:3px solid white;border-radius:50%;box-shadow:0 2px 8px rgba(49,130,246,.45)"></div>',
-          anchor: new window.naver.maps.Point(8, 8),
+            '<div style="display:flex;flex-direction:column;align-items:center"><div style="width:12px;height:12px;background:#3182F6;border:2px solid white;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.15)"></div></div>',
+          anchor: new window.naver.maps.Point(6, 6),
         },
       });
       markersRef.current.push(userMarker);
     }
 
-    restaurants.forEach((restaurant, index) => {
+    restaurants.forEach((restaurant) => {
       const isSelected = restaurant.id === selectedId;
       const marker = new window.naver.maps.Marker({
         position: new window.naver.maps.LatLng(restaurant.lat, restaurant.lng),
         map: mapInstanceRef.current!,
         title: restaurant.name,
         icon: {
-          content: `<div style="display:flex;align-items:center;justify-content:center;width:${isSelected ? 32 : 28}px;height:${isSelected ? 32 : 28}px;background:${isSelected ? "#1B64DA" : "#3182F6"};color:white;border:2px solid white;border-radius:10px;font-size:11px;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.2)">${index + 1}</div>`,
-          anchor: new window.naver.maps.Point(isSelected ? 16 : 14, isSelected ? 16 : 14),
+          content: buildMarkerHtml(restaurant, isSelected),
+          anchor: new window.naver.maps.Point(
+            isSelected ? 50 : 46,
+            isSelected ? 58 : 54,
+          ),
         },
       });
 
@@ -101,9 +154,8 @@ export function NaverMap({
 
   if (!clientId) {
     return (
-      <div className="flex h-64 flex-col items-center justify-center gap-2 bg-gradient-to-b from-[#E8F3FF] to-white text-sm">
-        <span className="text-3xl">🗺️</span>
-        <p className="font-medium text-toss-subtext">네이버 지도 API 키를 설정해 주세요</p>
+      <div className="flex h-64 flex-col items-center justify-center gap-1 bg-toss-bg px-6 text-center text-sm">
+        <p className="font-medium text-toss-subtext">지도를 불러오려면 API 키가 필요해요</p>
         <p className="text-xs text-toss-muted">.env.local 참고</p>
       </div>
     );
@@ -118,7 +170,7 @@ export function NaverMap({
           window.dispatchEvent(new Event("naver-maps-loaded"));
         }}
       />
-      <div ref={mapRef} className="h-64 w-full" />
+      <div ref={mapRef} className="h-72 w-full" />
     </>
   );
 }
